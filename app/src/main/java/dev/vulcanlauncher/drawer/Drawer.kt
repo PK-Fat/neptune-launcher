@@ -616,9 +616,15 @@ class Drawer(private val a: MainActivity) {
                 collapseWhenSingle = false,
             )
         else null
+    /**
+     * Lounge Chair: the action the search bar runs instead of searching here, or null for the built-in search. The two
+     * actions that lead back to this bar would loop, so they count as built-in.
+     */
+    private val searchOpens =
+        a.looks.str("drawerSearchOpens").takeIf { it != "none" && it != "search" && it != "drawer" }
     private val search: EditText =
         EditText(a).apply {
-            hint = a.getString(R.string.search_apps)
+            hint = a.getString(if (searchOpens == null) R.string.search_apps else R.string.search)
             textSize = if (style == DrawerStyle.GLASS || style == DrawerStyle.HOUSING) 15f else 16f
             setSingleLine()
             setTextColor(barInk)
@@ -662,6 +668,13 @@ class Drawer(private val a: MainActivity) {
                 index.invalidate()
                 if (!f && barOff && text.isBlank()) searchBar.visibility = View.GONE
             }
+            // Only a button then: it takes no text, so no keyboard comes up before the other app does.
+            if (searchOpens != null) {
+                isFocusable = false
+                isFocusableInTouchMode = false
+                isLongClickable = false
+                setOnClickListener { focusSearch() }
+            }
         }
 
     private lateinit var searchBar: View
@@ -669,6 +682,10 @@ class Drawer(private val a: MainActivity) {
 
     /** Focuses search with the keyboard up, showing the bar first when it's turned off. */
     internal fun focusSearch() {
+        if (searchOpens != null) {
+            a.homeMenus.perform(searchOpens)
+            return
+        }
         searchBar.visibility = View.VISIBLE
         search.requestFocus()
         a.getSystemService(InputMethodManager::class.java).showSoftInput(search, 0)
@@ -1243,13 +1260,19 @@ class Drawer(private val a: MainActivity) {
     }
 
     internal fun opened() {
-        if (keyboardOnOpen || a.looks.on("showKeyboard")) focusSearch()
+        // Show keyboard has nothing to show for with another app's search: opening the drawer would leave it at once.
+        if (searchOpens == null && (keyboardOnOpen || a.looks.on("showKeyboard"))) focusSearch()
         keyboardOnOpen = false
     }
 
     fun pull(up: Float, vy: Float, end: Boolean) = motion.pull(up, vy, end)
 
     fun show(keyboard: Boolean) {
+        // The Search action goes straight there, without the drawer sliding up behind it.
+        if (keyboard && searchOpens != null) {
+            focusSearch()
+            return
+        }
         prepare()
         keyboardOnOpen = keyboard
         motion.settle(open = true)

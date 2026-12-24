@@ -1,3 +1,6 @@
+> **Lounge Chair** is a fork of [Vulcan Launcher](https://github.com/krishnanunnir/vulcan-launcher) by Krishnanunni R (MIT License) that lets you swap its parts for the apps you prefer.
+> A production of The Ministry of Digital Affairs.
+
 <div align="center">
 
 <img src="docs/icon.svg" width="112" height="112" alt="Vulcan sunset logo">

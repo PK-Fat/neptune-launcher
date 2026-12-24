@@ -165,6 +165,7 @@
             "frequent",
             "pullToSearch",
             "showKeyboard",
+            "drawerSearchOpens",
             "fastScroll",
             "drawerInfinite"
           ],
@@ -2043,6 +2044,81 @@
           ],
           "description": "App drawer. Instead of closing Values: on (On), off (Off).",
           "title": "Pull down to search"
+        },
+        "drawerSearchOpens": {
+          "default": "none",
+          "x-names": {
+            "voice": "Voice search",
+            "settings": "Launcher settings",
+            "wallpaper": "Wallpaper",
+            "locklayout": "Lock or unlock layout",
+            "work": "Pause or resume work apps",
+            "quicksettings": "Expand quick settings",
+            "assistant": "Assistant",
+            "drawer": "App drawer",
+            "torch": "Toggle flashlight",
+            "none": "Nothing",
+            "widgets": "Add widget",
+            "defaultpage": "Default page",
+            "search": "Search",
+            "togglebar": "Toggle notification bar",
+            "now": "Now page",
+            "previews": "Desktop previews",
+            "lock": "Screen lock",
+            "recents": "Recent apps",
+            "power": "Power menu",
+            "notifications": "Expand notifications",
+            "toggledock": "Toggle dock",
+            "private": "Private Space",
+            "homesettings": "Default home app"
+          },
+          "anyOf": [
+            {
+              "enum": [
+                "none",
+                "drawer",
+                "now",
+                "notifications",
+                "quicksettings",
+                "togglebar",
+                "recents",
+                "defaultpage",
+                "previews",
+                "toggledock",
+                "search",
+                "voice",
+                "assistant",
+                "lock",
+                "power",
+                "settings",
+                "widgets",
+                "wallpaper",
+                "torch",
+                "locklayout",
+                "work",
+                "private",
+                "homesettings"
+              ]
+            },
+            {
+              "pattern": "^page:[0-8]$",
+              "type": "string"
+            },
+            {
+              "pattern": "^app:[^/]+/[^/]+/\\d+$",
+              "type": "string"
+            },
+            {
+              "pattern": "^shortcut:[^/]+/.+/\\d+$",
+              "type": "string"
+            },
+            {
+              "pattern": "^url:https?://\\S+$",
+              "type": "string"
+            }
+          ],
+          "description": "App drawer. Search bar opens: what the drawer's search bar opens instead of the built-in search (none keeps the built-in).",
+          "title": "Search bar opens"
         },
         "blur": {
           "default": "off",

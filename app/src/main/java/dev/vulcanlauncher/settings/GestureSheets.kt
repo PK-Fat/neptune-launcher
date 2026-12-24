@@ -79,6 +79,7 @@ private fun SettingsActivity.gestureTitleAndSub(c: Choice): Pair<String, String?
         "g_swipeRight" -> getString(R.string.gesture_swiperight_short) to getString(R.string.gesture_swiperight_sub)
         "g_rotateCw" -> getString(R.string.gesture_rotatecw_short) to null
         "g_rotateCcw" -> getString(R.string.gesture_rotateccw_short) to null
+        "drawerSearchOpens" -> getString(c.title) to getString(R.string.set_drawerSearchOpens_info)
         else -> getString(c.title) to null
     }
 
@@ -163,7 +164,8 @@ fun SettingsActivity.gestureActionRow(c: Choice): View {
                 )
             }
         } else {
-            text(getString(R.string.off), 12.5f, m3.onSurfaceVariant).apply {
+            val unset = if (c.key == "drawerSearchOpens") R.string.search_builtin else R.string.off
+            text(getString(unset), 12.5f, m3.onSurfaceVariant).apply {
                 setPaddingRelative((4 * dp).roundToInt(), 0, (4 * dp).roundToInt(), 0)
             }
         }
@@ -525,6 +527,10 @@ private fun SettingsActivity.gestureGlyphDrawable(key: String, color: Int): Draw
                 c.drawCircle(12f * s, 12f * s, 1.8f * s, fill)
             }
             "longMenu" -> for (y in floatArrayOf(7f, 12f, 17f)) c.drawLine(5f * s, y * s, 19f * s, y * s, stroke)
+            "drawerSearchOpens" -> {
+                c.drawCircle(10.5f * s, 10.5f * s, 5.5f * s, stroke)
+                c.drawLine(14.6f * s, 14.6f * s, 19.5f * s, 19.5f * s, stroke)
+            }
             "g_swipeUp" -> arrow(12f, 19.5f, 12f, 4.5f, 4.8f)
             "g_swipeDown" -> arrow(12f, 4.5f, 12f, 19.5f, 4.8f)
             "g_swipeLeft" -> arrow(19.5f, 12f, 4.5f, 12f, 4.8f)

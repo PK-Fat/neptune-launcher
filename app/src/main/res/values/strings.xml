@@ -745,7 +745,7 @@
     <string name="import_damaged">This file is damaged or incomplete. Copy it again.</string>
     <string name="auto_backup_not_saved">The automatic backup couldn’t be saved</string>
     <string name="restore_not_saved">The restored setup couldn’t be saved</string>
-    <string name="app_name" translatable="false">Vulcan</string>
+    <string name="app_name" translatable="false">Lounge Chair</string>
     <string name="badge_service_label">Vulcan badges</string>
     <string name="action_service_label">Vulcan actions</string>
     <plurals name="filter_icons">
@@ -813,6 +813,9 @@
     <string name="indicatorColor_labels">Same as labels</string>
     <string name="night_surface_hint">To keep the drawer or the Now page light at night, give it a night color in Custom colors.</string>
     <string name="set_drawerSearch">Search bar</string>
+    <string name="set_drawerSearchOpens">Search bar opens</string>
+    <string name="set_drawerSearchOpens_info">Use another search app in the drawer</string>
+    <string name="search_builtin">Built-in</string>
     <string name="drawerSearch_style">Follows the drawer style</string>
     <string name="labelSize_home">Same as home screen</string>
     <string name="action_torch">Toggle flashlight</string>

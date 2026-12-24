@@ -662,6 +662,16 @@ val LOOKS =
         ),
         onOff(DRAWER, "showKeyboard", R.string.set_showKeyboard, false),
         onOff(DRAWER, "pullToSearch", R.string.set_pullToSearch, false, R.string.set_pullToSearch_info),
+        // Lounge Chair: what the drawer's search bar opens instead of the built-in search ("none" keeps the built-in).
+        Choice(
+            DRAWER,
+            "drawerSearchOpens",
+            R.string.set_drawerSearchOpens,
+            "none",
+            ACTIONS,
+            ACTION_NAMES,
+            action = true,
+        ),
         onOff(DRAWER, "rememberPosition", R.string.set_rememberPosition, false, R.string.set_rememberPosition_info),
         onOff(DRAWER, "closeAfterLaunch", R.string.set_closeAfterLaunch, true, R.string.set_closeAfterLaunch_info),
         onOff(DRAWER, "fastScroll", R.string.set_fastScroll, true),
@@ -1021,6 +1031,7 @@ val SECTIONS: Map<String, List<Pair<Int, List<String>>>> =
                         "drawerStyle+drawerAlpha+drawerTheme",
                         "drawerCols+drawerRows+drawerGridLand+drawerIconSize+drawerLabels+drawerLabelSize",
                         "drawerSearch+pullToSearch+showKeyboard",
+                        "drawerSearchOpens",
                         "drawerAnim",
                     ),
                 R.string.sec_drawer_browsing to

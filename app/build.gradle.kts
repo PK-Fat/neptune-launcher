@@ -339,7 +339,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "dev.vulcanlauncher"
+        applicationId = "net.pkfat.loungechair"
         minSdk = 26
         targetSdk = 36
         versionCode = 41
