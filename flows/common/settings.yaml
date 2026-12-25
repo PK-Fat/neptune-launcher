@@ -6,6 +6,6 @@ appId: dev.vulcanlauncher
     while:
       notVisible: "Home screen"
     commands:
-      - tapOn: "Vulcan"   # the settings icon a fresh layout puts top right
+      - tapOn: "Neptune"   # the settings icon a fresh layout puts top right
       - waitForAnimationToEnd
 - assertVisible: "Home screen"

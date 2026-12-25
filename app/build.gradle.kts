@@ -339,11 +339,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "net.pkfat.loungechair"
+        applicationId = "net.pkfat.neptune"
         minSdk = 26
         targetSdk = 36
-        versionCode = 41
-        versionName = "0.37.1"
+        versionCode = 42
+        versionName = "0.1.1"
         // On-device gesture check (app/src/androidTest); a plain Instrumentation, no test libraries.
         testInstrumentationRunner = "dev.vulcanlauncher.DeviceCheck"
     }

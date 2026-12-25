@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="action_service_description">Permet à Vulcan de verrouiller l’écran et d’ouvrir les applis récentes, les réglages rapides et le menu d’alimentation depuis un geste. Ne lit aucun contenu de l’écran.</string>
+    <string name="action_service_description">Permet à Neptune de verrouiller l’écran et d’ouvrir les applis récentes, les réglages rapides et le menu d’alimentation depuis un geste. Ne lit aucun contenu de l’écran.</string>
     <string name="set_cols">Colonnes</string>
     <string name="set_rows">Lignes</string>
     <string name="set_pages">Pages</string>
@@ -378,8 +378,8 @@
     <string name="permissions">Autorisations</string>
     <string name="permissions_info">Ce à quoi le lanceur peut accéder</string>
     <string name="default_home">Appli d’accueil par défaut</string>
-    <string name="default_home_info">Faire de Vulcan votre écran d’accueil</string>
-    <string name="default_home_is">Vulcan est votre écran d’accueil</string>
+    <string name="default_home_info">Faire de Neptune votre écran d’accueil</string>
+    <string name="default_home_is">Neptune est votre écran d’accueil</string>
     <string name="choose_hidden_apps">Choisir les applis masquées</string>
     <string name="default_page_one">Ajoutez une page pour pouvoir en choisir une</string>
     <string name="restart">Redémarrer le lanceur</string>
@@ -460,10 +460,10 @@
     <string name="reset">Réinitialiser</string>
     <string name="import_failed">Échec de l’importation : %1$s</string>
     <string name="import_">Importer</string>
-    <string name="picker_restarted">Vulcan a redémarré pendant que le sélecteur était ouvert. Réessayez</string>
+    <string name="picker_restarted">Neptune a redémarré pendant que le sélecteur était ouvert. Réessayez</string>
     <string name="no_web_search_app">Aucune appli ne gère la recherche web</string>
     <string name="cant_open">Impossible d’ouvrir %1$s</string>
-    <string name="shortcut_unavailable">Raccourci indisponible (définissez Vulcan comme lanceur par défaut)</string>
+    <string name="shortcut_unavailable">Raccourci indisponible (définissez Neptune comme lanceur par défaut)</string>
     <string name="cant_open_activity">Impossible d’ouvrir cette activité</string>
     <string name="app_not_installed">L’appli n’est pas installée</string>
     <string name="app_unavailable">%1$s ne peut pas s’ouvrir. Elle est peut-être désactivée : voir Infos sur l’appli.</string>
@@ -495,7 +495,7 @@
     <string name="app_shortcut">Raccourci d’appli</string>
     <string name="app_shortcut_item">Raccourci d’appli…</string>
     <string name="no_app_shortcuts">%1$s n’a aucun raccourci</string>
-    <string name="shortcut_requires_home">Définissez Vulcan comme appli d’accueil par défaut pour ajouter des raccourcis d’appli.</string>
+    <string name="shortcut_requires_home">Définissez Neptune comme appli d’accueil par défaut pour ajouter des raccourcis d’appli.</string>
     <string name="activity">Activité</string>
     <string name="add_to_home">Ajouter à l’écran d’accueil</string>
     <string name="work_app">%1$s (pro)</string>
@@ -507,12 +507,12 @@
     <string name="no_app_handles">Aucune appli ne gère cela</string>
     <string name="no_voice_app">Aucune appli vocale installée. Installez une appli de reconnaissance vocale pour chercher à la voix.</string>
     <string name="accessibility_title">Activer le service d’accessibilité</string>
-    <string name="accessibility_text">Vulcan n’utilise l’API AccessibilityService que lorsque vous déclenchez un geste ou un raccourci pour verrouiller l’écran, ouvrir les applis récentes, les notifications, les réglages rapides ou le menu d’alimentation.\n\nLe service ne lit pas le contenu de l’écran, n’enregistre pas vos interactions et ne collecte ni ne partage aucune donnée personnelle. Il exécute uniquement l’action demandée. L’accès est facultatif ; le reste du lanceur fonctionne sans lui. Vous pouvez le désactiver à tout moment dans les paramètres d’accessibilité d’Android.\n\nTouchez J’accepte et ouvre les paramètres pour continuer, puis activez Actions Vulcan.</string>
+    <string name="accessibility_text">Neptune n’utilise l’API AccessibilityService que lorsque vous déclenchez un geste ou un raccourci pour verrouiller l’écran, ouvrir les applis récentes, les notifications, les réglages rapides ou le menu d’alimentation.\n\nLe service ne lit pas le contenu de l’écran, n’enregistre pas vos interactions et ne collecte ni ne partage aucune donnée personnelle. Il exécute uniquement l’action demandée. L’accès est facultatif ; le reste du lanceur fonctionne sans lui. Vous pouvez le désactiver à tout moment dans les paramètres d’accessibilité d’Android.\n\nTouchez J’accepte et ouvre les paramètres pour continuer, puis activez Actions Neptune.</string>
     <string name="agree_open_settings">J’accepte et ouvre les paramètres</string>
     <string name="privacy_policy">Politique de confidentialité</string>
     <string name="backup_saved">Sauvegarde enregistrée</string>
     <string name="backup_failed">Échec de la sauvegarde : %1$s</string>
-    <string name="skipped_settings">Paramètres ignorés avec des valeurs inutilisables par Vulcan : %1$s</string>
+    <string name="skipped_settings">Paramètres ignorés avec des valeurs inutilisables par Neptune : %1$s</string>
     <string name="now_media">Média</string>
     <string name="now_notification_access">Activer l’accès aux notifications</string>
     <string name="now_playing">En lecture</string>
@@ -612,15 +612,15 @@
     <string name="page_of">Page %1$d sur %2$d</string>
     <string name="not_launcher_backup">Ce n’est pas une sauvegarde de %1$s</string>
     <string name="list_or">%1$s ou %2$s</string>
-    <string name="not_vulcan_backup">Ce n’est pas une sauvegarde Vulcan</string>
+    <string name="not_vulcan_backup">Ce n’est pas une sauvegarde Neptune</string>
     <string name="backup_empty">Le fichier est vide. La sauvegarde n’a peut-être pas fini d’être enregistrée.</string>
     <string name="backup_other_launcher">Sauvegarde d’un autre lanceur : utilisez Importer ci-dessous.</string>
-    <string name="backup_newer">Créée par une version plus récente de Vulcan. Mettez Vulcan à jour pour la restaurer.</string>
+    <string name="backup_newer">Créée par une version plus récente de Neptune. Mettez Neptune à jour pour la restaurer.</string>
     <string name="backup_too_large">Le fichier est trop volumineux pour être une sauvegarde</string>
     <string name="auto_backup_not_saved">La sauvegarde automatique n’a pas pu être enregistrée</string>
     <string name="restore_not_saved">La configuration restaurée n’a pas pu être enregistrée</string>
-    <string name="badge_service_label">Pastilles Vulcan</string>
-    <string name="action_service_label">Actions Vulcan</string>
+    <string name="badge_service_label">Pastilles Neptune</string>
+    <string name="action_service_label">Actions Neptune</string>
     <plurals name="filter_icons">
         <item quantity="one">Filtrer %1$d icône</item>
         <item quantity="other">Filtrer %1$d icônes</item>
@@ -676,7 +676,7 @@
     <string name="no_work_profile">Aucun profil professionnel</string>
     <string name="work_paused">Profil professionnel en pause</string>
     <string name="work_resumed">Profil professionnel activé</string>
-    <string name="work_needs_home">Définissez Vulcan comme appli d’accueil pour mettre en pause les applis professionnelles</string>
+    <string name="work_needs_home">Définissez Neptune comme appli d’accueil pour mettre en pause les applis professionnelles</string>
     <string name="work_refused">Android n’a pas modifié le profil professionnel</string>
     <string name="no_flashlight">Aucune lampe torche disponible pour le moment</string>
     <string name="name">Nom</string>
@@ -685,7 +685,7 @@
     <string name="restore_from_file">Restaurer depuis un fichier</string>
     <string name="restore_auto_info">Enregistrée %1$s</string>
     <string name="restore_auto_none">Aucune sauvegarde automatique pour l’instant</string>
-    <string name="restore_auto_none_info">Vulcan en enregistre une par jour sur ce téléphone et conserve les trois dernières</string>
+    <string name="restore_auto_none_info">Neptune en enregistre une par jour sur ce téléphone et conserve les trois dernières</string>
     <string name="restore_auto_confirm">Remplacer la disposition et les paramètres par la sauvegarde automatique du %1$s ?</string>
     <string name="restore">Restaurer</string>
     <string name="share_style_link">Partager sous forme de lien</string>
@@ -706,7 +706,7 @@
         <item quantity="other">Appliquer %1$d réglages de ce lien ? Vos éléments de l’écran d’accueil restent enregistrés, mais les changements de grille peuvent les déplacer.</item>
     </plurals>
     <string name="import_launcher_backup">Importer depuis un autre lanceur</string>
-    <string name="perm_intro">Vulcan ne va jamais en ligne. Ces autorisations lui permettent d’en faire plus, et chacune ne s’active qu’après votre accord dans les paramètres Android.</string>
+    <string name="perm_intro">Neptune ne va jamais en ligne. Ces autorisations lui permettent d’en faire plus, et chacune ne s’active qu’après votre accord dans les paramètres Android.</string>
     <string name="perm_count">%1$d sur %2$d autorisées</string>
     <string name="perm_notifications">Accès aux notifications</string>
     <string name="perm_notifications_info">Pastilles et notifications dans le menu d’appui long</string>
@@ -730,13 +730,13 @@
     <string name="welcome_tagline">Un écran d’accueil sans accès internet. Rien de ce qu’il fait ne peut sortir de votre téléphone.</string>
     <string name="welcome_begin">Commencer</string>
     <string name="welcome_home_title">Faites-en votre accueil</string>
-    <string name="welcome_home_body">Vulcan s’ouvre quand vous appuyez sur Accueil. Vous pouvez revenir en arrière à tout moment dans les paramètres d’Android.</string>
+    <string name="welcome_home_body">Neptune s’ouvre quand vous appuyez sur Accueil. Vous pouvez revenir en arrière à tout moment dans les paramètres d’Android.</string>
     <string name="welcome_home_set">Définir comme appli d’accueil</string>
     <string name="welcome_not_now">Plus tard</string>
     <string name="welcome_setup_title">Récupérez votre écran d’accueil</string>
     <string name="welcome_setup_body">Choisissez une sauvegarde de %1$s et vos applis, dossiers, dock, grille et widgets seront récupérés.</string>
     <string name="welcome_import">Importer depuis un autre lanceur</string>
-    <string name="welcome_restore">Restaurer une sauvegarde Vulcan</string>
+    <string name="welcome_restore">Restaurer une sauvegarde Neptune</string>
     <string name="welcome_fresh">Partir de zéro</string>
     <string name="widget_slot_add">Touchez pour ajouter</string>
     <string name="widget_slot_missing">Appli non installée</string>
@@ -744,14 +744,14 @@
     <string name="widget_slot_describe">Ajouter le widget %1$s</string>
     <string name="review_title">Votre écran d’accueil %1$s</string>
     <string name="review_another">Choisir un autre fichier</string>
-    <string name="import_is_vulcan">C’est une sauvegarde Vulcan : utilisez « Restaurer depuis un fichier ».</string>
+    <string name="import_is_vulcan">C’est une sauvegarde Neptune : utilisez « Restaurer depuis un fichier ».</string>
     <string name="import_no_layout">Cette sauvegarde %1$s ne contient aucun écran d’accueil</string>
     <string name="import_nothing">Aucune appli de cette sauvegarde n’est sur ce téléphone</string>
     <string name="review_grid">%1$d × %2$d</string>
     <string name="review_grid_half">, demi-cellules</string>
     <string name="review_grid_start">, commence à la page %1$d</string>
-    <string name="review_kept">Votre pack d\'icônes, votre thème et vos autres réglages Vulcan restent tels quels.</string>
-    <string name="review_newer">Cette sauvegarde vient d’une version de %1$s plus récente que celles que Vulcan connaît. Vérifiez l’aperçu avant d’importer.</string>
+    <string name="review_kept">Votre pack d\'icônes, votre thème et vos autres réglages Neptune restent tels quels.</string>
+    <string name="review_newer">Cette sauvegarde vient d’une version de %1$s plus récente que celles que Neptune connaît. Vérifiez l’aperçu avant d’importer.</string>
     <string name="review_row_renamed">Applis renommées</string>
     <plurals name="review_tabs"><item quantity="one">%1$d onglet</item><item quantity="other">%1$d onglets</item></plurals>
     <plurals name="review_gestures"><item quantity="one">%1$d geste</item><item quantity="other">%1$d gestes</item></plurals>
@@ -787,8 +787,8 @@
         <item quantity="one" tools:ignore="ImpliedQuantity">Récupérez votre widget</item>
         <item quantity="other">Récupérez vos %1$d widgets</item>
     </plurals>
-    <string name="widgets_body">Android demande une autorisation unique avant que Vulcan puisse afficher des widgets. Cochez cette case et le reste revient tout seul.</string>
-    <string name="widgets_always">Toujours autoriser Vulcan</string>
+    <string name="widgets_body">Android demande une autorisation unique avant que Neptune puisse afficher des widgets. Cochez cette case et le reste revient tout seul.</string>
+    <string name="widgets_always">Toujours autoriser Neptune</string>
     <string name="widgets_continue">Continuer</string>
     <string name="widgets_skip">Ignorer pour l’instant</string>
     <!-- Tiroir d’applis › Onglets et dossiers -->
@@ -888,15 +888,15 @@
     <string name="backup_folder_saved">Sauvegardes automatiques enregistrées dans le dossier</string>
     <string name="backup_folder_failed">Impossible d’enregistrer dans ce dossier</string>
     <string name="backup_save_summary">Enregistrer dans un fichier ou envoyer à une appli</string>
-    <string name="backup_save_stage_title">Configuration Vulcan actuelle</string>
+    <string name="backup_save_stage_title">Configuration Neptune actuelle</string>
     <string name="backup_save_stage_sub">Sauvegarde hors ligne complète (.json) · Disposition, dossiers, widgets &amp; paramètres</string>
     <string name="backup_save_file_card">Enregistrer dans un fichier</string>
     <string name="backup_save_file_card_info">Choisir un dossier sur ce téléphone</string>
     <string name="backup_send_card">Envoyer à une appli</string>
     <string name="backup_send_card_info">E-mail, messagerie ou cloud</string>
-    <string name="backup_restore_file_summary">Sauvegarde Vulcan (.json)</string>
-    <string name="restore_file_confirm_named">Remplacer votre disposition et vos paramètres par %1$s ? Vulcan conserve d’abord une copie automatique de votre configuration actuelle.</string>
-    <string name="restore_file_confirm">Remplacer votre disposition et vos paramètres par ce fichier de sauvegarde ? Vulcan conserve d’abord une copie automatique de votre configuration actuelle.</string>
+    <string name="backup_restore_file_summary">Sauvegarde Neptune (.json)</string>
+    <string name="restore_file_confirm_named">Remplacer votre disposition et vos paramètres par %1$s ? Neptune conserve d’abord une copie automatique de votre configuration actuelle.</string>
+    <string name="restore_file_confirm">Remplacer votre disposition et vos paramètres par ce fichier de sauvegarde ? Neptune conserve d’abord une copie automatique de votre configuration actuelle.</string>
     <string name="backup_style_links">Liens de style</string>
     <string name="backup_style_default_summary">Paramètres par défaut · Importer une URL</string>
     <string name="backup_style_default_pill">Par défaut</string>

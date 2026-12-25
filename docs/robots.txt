@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://vulcanlauncher.dev/sitemap.xml

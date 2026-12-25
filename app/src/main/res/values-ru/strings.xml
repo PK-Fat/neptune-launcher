@@ -21,8 +21,8 @@
     <string name="action_quicksettings">Развернуть быстрые настройки</string>
     <string name="action_recents">Недавние приложения</string>
     <string name="action_search">Поиск</string>
-    <string name="action_service_description">Позволяет Vulcan блокировать экран жестом, а также открывать недавние приложения, быстрые настройки и меню питания. Не читает содержимое экрана.</string>
-    <string name="action_service_label">Действия Vulcan</string>
+    <string name="action_service_description">Позволяет Neptune блокировать экран жестом, а также открывать недавние приложения, быстрые настройки и меню питания. Не читает содержимое экрана.</string>
+    <string name="action_service_label">Действия Neptune</string>
     <string name="action_settings">Настройки лаунчера</string>
     <string name="action_togglebar">Переключить строку состояния</string>
     <string name="action_toggledock">Переключить док</string>
@@ -48,7 +48,7 @@
     <string name="badgeSize_large">Крупный</string>
     <string name="badgeSize_medium">Средний</string>
     <string name="badgeSize_small">Мелкий</string>
-    <string name="badge_service_label">Значки уведомлений Vulcan</string>
+    <string name="badge_service_label">Значки уведомлений Neptune</string>
     <string name="badges_dots">Точки</string>
     <string name="badges_dynamic">Динамический (изображение уведомления)</string>
     <string name="badges_numeric">Точки с числами</string>
@@ -84,7 +84,7 @@
     <string name="convert_to_folder">Преобразовать в папку</string>
     <string name="convert_to_tab">Преобразовать во вкладку</string>
     <string name="default_home">Приложение главного экрана по умолчанию</string>
-    <string name="default_home_info">Сделать Vulcan вашим главным экраном</string>
+    <string name="default_home_info">Сделать Neptune вашим главным экраном</string>
     <string name="delete">Удалить</string>
     <string name="dockBg_card">Карточка</string>
     <string name="dockBg_glass">Стекло</string>
@@ -234,7 +234,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="list_or">%1$s или %2$s</string>
     <string name="not_used_by_bg">Не используется с фоном «%1$s»</string>
     <string name="panels_amoled">При выборе цвета темы «Чёрный AMOLED» панели всегда остаются тёмными.</string>
-    <string name="not_vulcan_backup">Это не резервная копия Vulcan</string>
+    <string name="not_vulcan_backup">Это не резервная копия Neptune</string>
     <string name="now_all_day">Весь день: %1$s</string>
     <string name="now_allow_calendar">Разрешить доступ к календарю</string>
     <string name="now_allow_contacts">Разрешить доступ к контактам</string>
@@ -265,7 +265,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="panel_launcher">Лаунчер</string>
     <string name="permissions">Разрешения</string>
     <string name="permissions_info">К чему у лаунчера есть доступ</string>
-    <string name="picker_restarted">Vulcan перезапустился, пока был открыт выбор. Попробуйте ещё раз</string>
+    <string name="picker_restarted">Neptune перезапустился, пока был открыт выбор. Попробуйте ещё раз</string>
     <string name="preview_fan">Веер</string>
     <string name="preview_grid">Сетка</string>
     <string name="preview_line">Линия</string>
@@ -436,9 +436,9 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="shape_tapered">Обрезанная форма</string>
     <string name="shape_teardrop">Капля</string>
     <string name="shape_vessel">Сосуд</string>
-    <string name="shortcut_unavailable">"Ярлык недоступен (назначьте Vulcan лаунчером по умолчанию)"</string>
+    <string name="shortcut_unavailable">"Ярлык недоступен (назначьте Neptune лаунчером по умолчанию)"</string>
     <string name="shortcuts">Ярлыки</string>
-    <string name="skipped_settings">"Пропущены настройки со значениями, которые Vulcan не может использовать: %1$s"</string>
+    <string name="skipped_settings">"Пропущены настройки со значениями, которые Neptune не может использовать: %1$s"</string>
     <string name="sort_az">По названию (А–Я)</string>
     <string name="sort_installed">Сначала недавно установленные</string>
     <string name="sort_used">По частоте использования</string>
@@ -489,11 +489,11 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="restore_from_file">Восстановить из файла</string>
     <string name="restore_auto_info">Сохранена %1$s</string>
     <string name="restore_auto_none">Автоматических копий пока нет</string>
-    <string name="restore_auto_none_info">Vulcan сохраняет по одной резервной копии в день и хранит три последние копии.</string>
+    <string name="restore_auto_none_info">Neptune сохраняет по одной резервной копии в день и хранит три последние копии.</string>
     <string name="restore_auto_confirm">Заменить макет и настройки автоматической копией от %1$s?</string>
     <string name="restore">Восстановить</string>
     <string name="import_launcher_backup">Импорт из другого лаунчера</string>
-    <string name="perm_intro">Vulcan никогда не подключается к интернету. Эти разрешения расширяют его возможности, но каждое начинает действовать только после того, как вы предоставите его в настройках Android.</string>
+    <string name="perm_intro">Neptune никогда не подключается к интернету. Эти разрешения расширяют его возможности, но каждое начинает действовать только после того, как вы предоставите его в настройках Android.</string>
     <string name="perm_count">Разрешено: %1$d из %2$d</string>
     <string name="perm_notifications">Доступ к уведомлениям</string>
     <string name="perm_notifications_info">Значки и уведомления в меню долгого нажатия</string>
@@ -640,7 +640,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="action_work">Переключить рабочий профиль</string>
     <string name="action_open_folder">Открыть папку</string>
     <string name="no_work_profile">Нет рабочего профиля</string>
-    <string name="accessibility_text">Vulcan использует API службы специальных возможностей, только когда вы выполняете жест или запускаете ярлык, чтобы заблокировать экран, открыть список недавних приложений, развернуть панель уведомлений, открыть быстрые настройки или меню питания.\n\nСлужба не читает содержимое экрана, не записывает ваши действия, не собирает и не передаёт персональные данные. Она выполняет только запрошенное вами действие. Предоставлять доступ необязательно: остальные функции лаунчера работают и без него. Вы можете отключить службу в любой момент в настройках специальных возможностей Android.\n\nНажмите «Согласиться и открыть настройки», чтобы продолжить, а затем включите службу «Действия Vulcan».</string>
+    <string name="accessibility_text">Neptune использует API службы специальных возможностей, только когда вы выполняете жест или запускаете ярлык, чтобы заблокировать экран, открыть список недавних приложений, развернуть панель уведомлений, открыть быстрые настройки или меню питания.\n\nСлужба не читает содержимое экрана, не записывает ваши действия, не собирает и не передаёт персональные данные. Она выполняет только запрошенное вами действие. Предоставлять доступ необязательно: остальные функции лаунчера работают и без него. Вы можете отключить службу в любой момент в настройках специальных возможностей Android.\n\nНажмите «Согласиться и открыть настройки», чтобы продолжить, а затем включите службу «Действия Neptune».</string>
     <string name="agree_open_settings">Согласиться и открыть настройки</string>
     <string name="privacy_policy">Политика конфиденциальности</string>
     <string name="sort_manual">Вручную</string>
@@ -651,14 +651,14 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="in_groups">В %1$s</string>
     <string name="review_title">Ваш главный экран из %1$s</string>
     <string name="review_another">Выбрать другой файл</string>
-    <string name="import_is_vulcan">Это резервная копия Vulcan: используйте «Восстановить из файла».</string>
+    <string name="import_is_vulcan">Это резервная копия Neptune: используйте «Восстановить из файла».</string>
     <string name="import_no_layout">В этой резервной копии %1$s нет главного экрана</string>
     <string name="import_nothing">Ни одного приложения из этой копии нет на этом телефоне</string>
     <string name="review_grid">%1$d × %2$d</string>
     <string name="review_grid_half">, половинные ячейки</string>
     <string name="review_grid_start">, начинается со страницы %1$d</string>
-    <string name="review_kept">Ваш пакет значков, тема и другие настройки Vulcan останутся как есть.</string>
-    <string name="review_newer">Эта резервная копия из более новой версии %1$s, чем знает Vulcan. Проверьте превью перед импортом.</string>
+    <string name="review_kept">Ваш пакет значков, тема и другие настройки Neptune останутся как есть.</string>
+    <string name="review_newer">Эта резервная копия из более новой версии %1$s, чем знает Neptune. Проверьте превью перед импортом.</string>
     <string name="review_row_renamed">Переименованные приложения</string>
     <plurals name="review_tabs"><item quantity="one">%1$d вкладка</item><item quantity="few">%1$d вкладки</item><item quantity="many">%1$d вкладок</item><item quantity="other">%1$d вкладки</item></plurals>
     <plurals name="review_gestures"><item quantity="one">%1$d жест</item><item quantity="few">%1$d жеста</item><item quantity="many">%1$d жестов</item><item quantity="other">%1$d жеста</item></plurals>
@@ -681,15 +681,15 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="welcome_begin">Начать</string>
     <string name="welcome_fresh">Начать с нуля</string>
     <string name="welcome_import">Импорт из другого лаунчера</string>
-    <string name="welcome_restore">Восстановить резервную копию Vulcan</string>
+    <string name="welcome_restore">Восстановить резервную копию Neptune</string>
     <string name="welcome_setup_title">Перенесите свой главный экран</string>
     <string name="welcome_setup_body">Выберите резервную копию %1$s — и сюда перенесутся ваши приложения, папки, док, параметры сетки и виджеты.</string>
-    <string name="welcome_home_title">Сделайте Vulcan главным экраном</string>
-    <string name="welcome_home_body">Vulcan будет открываться при нажатии кнопки «Домой». В любой момент можно снова выбрать прежний лаунчер в настройках Android.</string>
+    <string name="welcome_home_title">Сделайте Neptune главным экраном</string>
+    <string name="welcome_home_body">Neptune будет открываться при нажатии кнопки «Домой». В любой момент можно снова выбрать прежний лаунчер в настройках Android.</string>
     <string name="welcome_home_set">Сделать главным экраном</string>
     <string name="welcome_not_now">Не сейчас</string>
-    <string name="widgets_body">Android один раз запросит разрешение, прежде чем Vulcan сможет показывать виджеты. Отметьте этот пункт — и остальные виджеты восстановятся автоматически.</string>
-    <string name="widgets_always">Всегда разрешать Vulcan</string>
+    <string name="widgets_body">Android один раз запросит разрешение, прежде чем Neptune сможет показывать виджеты. Отметьте этот пункт — и остальные виджеты восстановятся автоматически.</string>
+    <string name="widgets_always">Всегда разрешать Neptune</string>
     <string name="widgets_continue">Продолжить</string>
     <string name="widgets_skip">Пропустить</string>
     <string name="widget_slot_add">Нажмите, чтобы добавить</string>
@@ -786,7 +786,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="now_card_apps">Приложения</string>
     <string name="now_card_widget">Виджет</string>
     <string name="set_tabBar">Панель вкладок</string>
-    <string name="shortcut_requires_home">Чтобы добавлять ярлыки приложений, установите Vulcan в качестве приложения главного экрана по умолчанию.</string>
+    <string name="shortcut_requires_home">Чтобы добавлять ярлыки приложений, установите Neptune в качестве приложения главного экрана по умолчанию.</string>
     <string name="suggest_folders">Предложить папки</string>
     <string name="suggest_info">Группировка основана на категории, которую указывает само приложение. Приложения, уже находящиеся в папке, остаются на месте.</string>
     <string name="suggest_title">Предлагаемые папки</string>
@@ -821,7 +821,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="set_badgeShape">Форма</string>
     <string name="badges_off_unused">Не используется, пока значки уведомлений выключены</string>
     <string name="choose_hidden_apps">Выбрать скрытые приложения</string>
-    <string name="default_home_is">Vulcan используется как главный экран</string>
+    <string name="default_home_is">Neptune используется как главный экран</string>
     <string name="default_page_one">Добавьте ещё одну страницу, чтобы выбрать страницу по умолчанию</string>
     <string name="tab_private_fixed">Всегда после вкладки «Все приложения»</string>
     <string name="work_paused">Рабочий профиль приостановлен</string>
@@ -862,7 +862,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="set_searchSettings_info">Например, разделы «Wi-Fi» или «Батарея»</string>
     <string name="set_searchShortcuts">Ярлыки приложений</string>
     <string name="set_searchShortcuts_info">Например, «Новая вкладка» или «Написать»</string>
-    <string name="work_needs_home">Установите Vulcan в качестве приложения главного экрана по умолчанию, чтобы приостанавливать приложения рабочего профиля</string>
+    <string name="work_needs_home">Установите Neptune в качестве приложения главного экрана по умолчанию, чтобы приостанавливать приложения рабочего профиля</string>
     <string name="work_refused">Android не изменил рабочий профиль</string>
     <string name="a11y_folder_item">%1$s — папка</string>
     <string name="arrange_empty">Нет приложений для размещения</string>
@@ -879,7 +879,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="app_unavailable">%1$s сейчас не удаётся открыть. Возможно, приложение отключено. См. сведения о приложении.</string>
     <string name="backup_empty">Файл пуст. Возможно, сохранение резервной копии не завершилось.</string>
     <string name="backup_other_launcher">Резервная копия создана другим лаунчером. Используйте пункт «Импорт из другого лаунчера».</string>
-    <string name="backup_newer">Резервная копия создана в более новой версии Vulcan. Обновите Vulcan, чтобы восстановить её.</string>
+    <string name="backup_newer">Резервная копия создана в более новой версии Neptune. Обновите Neptune, чтобы восстановить её.</string>
     <plurals name="dock_icons_summary">
         <item quantity="one">%1$d значок · %2$d dp</item>
         <item quantity="few">%1$d значка · %2$d dp</item>
@@ -1002,7 +1002,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="badges_preview_off">Отключены — значки приложений остаются без отметок</string>
     <string name="badges_preview_dynamic">Показывает изображение из уведомления, если оно доступно; иначе используется цвет</string>
     <string name="badges_perm_title">Требуется доступ к уведомлениям</string>
-    <string name="badges_perm_info">Разрешите Vulcan получать количество непрочитанных уведомлений для отображения на значках приложений</string>
+    <string name="badges_perm_info">Разрешите Neptune получать количество непрочитанных уведомлений для отображения на значках приложений</string>
 <string name="icon_first_app">Значок первого приложения</string>
     <string name="iconPack_active_tag">Активный</string>
     <string name="iconPack_autogen_short">Автооформление остальных</string>
@@ -1082,7 +1082,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="folder_tab_default">По умолчанию (%1$s)</string>
     <string name="folder_in_tab">%1$s · %2$s</string>
     <string name="search_bar_replace">Заменить на виджет</string>
-    <string name="search_bar_restore">Восстановить поиск Vulcan</string>
+    <string name="search_bar_restore">Восстановить поиск Neptune</string>
     <string name="search_bar_home_menu">Меню главного экрана</string>
     <string name="color_opacity">Непрозрачность</string>
     <string name="fillFromBottom_off">Выкл.</string>
@@ -1097,13 +1097,13 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="open_website_hint">https://example.com</string>
     <string name="open_website_invalid">Введите корректный веб-адрес, начинающийся с http:// или https://</string>
     <string name="import_damaged">Файл повреждён или скопирован не полностью. Скопируйте его ещё раз.</string>
-    <string name="import_unreadable">Vulcan не может прочитать резервную копию %1$s.</string>
-    <string name="review_kept_rest">Остальные настройки Vulcan останутся без изменений.</string>
+    <string name="import_unreadable">Neptune не может прочитать резервную копию %1$s.</string>
+    <string name="review_kept_rest">Остальные настройки Neptune останутся без изменений.</string>
     <string name="review_row_icons">Изменённые значки</string>
     <string name="review_labels_home">Главный экран: %1$s</string>
     <string name="review_labels_dock">Док: %1$s</string>
-    <string name="review_no_room">Для них не нашлось места на главном экране Vulcan.</string>
-    <string name="review_wallpaper">Vulcan сохранит текущие обои телефона.</string>
+    <string name="review_no_room">Для них не нашлось места на главном экране Neptune.</string>
+    <string name="review_wallpaper">Neptune сохранит текущие обои телефона.</string>
     <string name="review_damaged">Часть резервной копии повреждена, поэтому некоторые данные не будут восстановлены. Проверьте предварительный просмотр перед импортом.</string>
     <plurals name="review_shortcuts">
         <item quantity="one">%1$d ярлык</item>
@@ -1111,7 +1111,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
         <item quantity="many">%1$d ярлыков</item>
         <item quantity="other">%1$d ярлыка</item>
     </plurals>
-    <string name="review_shortcut_kind">Vulcan не может открыть ярлыки этого типа.</string>
+    <string name="review_shortcut_kind">Neptune не может открыть ярлыки этого типа.</string>
     <string name="icon_size_fits">В сетке %2$d × %3$d значки отображаются в размере %1$d dp. Уменьшите число столбцов или строк либо отключите подписи, чтобы увеличить значки.</string>
     <string name="dock_icon_size_fits">В доке с %2$d столбцами значки отображаются в размере %1$d dp. Уменьшите число столбцов, чтобы увеличить значки.</string>
     <string name="corner_all">Все углы</string>
@@ -1124,8 +1124,8 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="corner_round">Округлый</string>
     <string name="corner_squircle">Сквиркл</string>
     <string name="corner_cut">Срезанный</string>
-    <string name="colors_day_info">Дневные цвета используются, когда Vulcan работает в светлом режиме. Не заданные вручную цвета берутся из темы.</string>
-    <string name="colors_night_info">Ночные цвета используются, когда Vulcan работает в тёмном режиме: ночью или при тёмной теме панелей.</string>
+    <string name="colors_day_info">Дневные цвета используются, когда Neptune работает в светлом режиме. Не заданные вручную цвета берутся из темы.</string>
+    <string name="colors_night_info">Ночные цвета используются, когда Neptune работает в тёмном режиме: ночью или при тёмной теме панелей.</string>
     <string name="colors_everywhere">Везде</string>
     <string name="colors_surfaces">Поверхности</string>
     <string name="colors_parts">Элементы · одинаковые в обоих режимах</string>
@@ -1136,7 +1136,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="quick_start_title">Настрой под себя</string>
     <string name="quick_start_body">Всё это можно изменить позже в настройках.</string>
     <string name="quick_colors">Цвета</string>
-    <string name="quick_vulcan">Vulcan</string>
+    <string name="quick_vulcan">Neptune</string>
     <string name="quick_wallpaper">Обои</string>
     <string name="quick_black">Чёрный</string>
     <string name="quick_mode">Светлый или тёмный режим</string>
@@ -1190,7 +1190,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="engine_custom">Свой поиск…</string>
     <string name="engine_custom_title">Свой поиск</string>
     <string name="engine_custom_hint" formatted="false">https://example.com/search?q=%s</string>
-    <string name="engine_custom_info" formatted="false">Адрес страницы поиска, где %s обозначает место для поискового запроса. Vulcan сам не открывает этот адрес — это делает браузер.</string>
+    <string name="engine_custom_info" formatted="false">Адрес страницы поиска, где %s обозначает место для поискового запроса. Neptune сам не открывает этот адрес — это делает браузер.</string>
     <string name="engine_custom_invalid" formatted="false">Необходимо указать http:// или https:// и %s</string>
     <string name="set_dockInfinite">Бесконечная прокрутка</string>
     <string name="set_dockInfinite_info">После последней страницы дока прокрутка возвращается к первой.</string>
@@ -1251,7 +1251,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="set_isolateTabs_info">Переключение вкладок только нажатием на панель, без горизонтального свайпа</string>
     <string name="search_logo">Логотип</string>
     <string name="search_logo_search">Лупа</string>
-    <string name="search_logo_vulcan">Vulcan</string>
+    <string name="search_logo_vulcan">Neptune</string>
     <string name="search_buttons">Кнопки</string>
     <string name="search_buttons_info">Можно добавить до двух кнопок в конец поисковой панели; их порядок соответствует последовательности выбора</string>
     <string name="search_maps_any">Приложение для карт</string>
@@ -1305,7 +1305,7 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="apk_saved">Сохранено: %1$s</string>
     <string name="apk_not_saved">Не удалось сохранить %1$s</string>
     <string name="share">Поделиться</string>
-    <string name="open_backup_label">Восстановить в Vulcan</string>
+    <string name="open_backup_label">Восстановить в Neptune</string>
     <string name="backup_send">Отправить резервную копию</string>
     <string name="set_popupStyle">Стиль всплывающего меню</string>
     <string name="set_popupItems">Действия всплывающего меню</string>
@@ -1402,15 +1402,15 @@ adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS
     <string name="backup_folder_saved">Автоматические копии сохранены в папку</string>
     <string name="backup_folder_failed">Не удалось сохранить в эту папку</string>
     <string name="backup_save_summary">Сохранить в файл или отправить в приложение</string>
-    <string name="backup_save_stage_title">Текущая конфигурация Vulcan</string>
+    <string name="backup_save_stage_title">Текущая конфигурация Neptune</string>
     <string name="backup_save_stage_sub">Полная офлайн-копия (.json) · Макет, папки, виджеты и настройки</string>
     <string name="backup_save_file_card">Сохранить в файл</string>
     <string name="backup_save_file_card_info">Выбрать папку на этом телефоне</string>
     <string name="backup_send_card">Отправить в приложение</string>
     <string name="backup_send_card_info">Почта, мессенджер или облако</string>
-    <string name="backup_restore_file_summary">Резервная копия Vulcan (.json)</string>
-    <string name="restore_file_confirm_named">Заменить макет и настройки файлом %1$s? Vulcan предварительно сохранит автоматическую копию текущей конфигурации.</string>
-    <string name="restore_file_confirm">Заменить макет и настройки этим файлом резервной копии? Vulcan предварительно сохранит автоматическую копию текущей конфигурации.</string>
+    <string name="backup_restore_file_summary">Резервная копия Neptune (.json)</string>
+    <string name="restore_file_confirm_named">Заменить макет и настройки файлом %1$s? Neptune предварительно сохранит автоматическую копию текущей конфигурации.</string>
+    <string name="restore_file_confirm">Заменить макет и настройки этим файлом резервной копии? Neptune предварительно сохранит автоматическую копию текущей конфигурации.</string>
     <string name="backup_style_links">Ссылки на стиль</string>
     <string name="backup_style_default_summary">Настройки по умолчанию · Импорт URL</string>
     <string name="backup_style_default_pill">По умолчанию</string>

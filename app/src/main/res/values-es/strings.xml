@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="action_service_description">Permite a Vulcan bloquear la pantalla y abrir las aplicaciones recientes, los ajustes rápidos y el menú de encendido con un gesto. No lee el contenido de la pantalla.</string>
+    <string name="action_service_description">Permite a Neptune bloquear la pantalla y abrir las aplicaciones recientes, los ajustes rápidos y el menú de encendido con un gesto. No lee el contenido de la pantalla.</string>
     <string name="set_cols">Columnas</string>
     <string name="set_rows">Filas</string>
     <string name="set_pages">Páginas</string>
@@ -355,8 +355,8 @@
     <string name="permissions">Permisos</string>
     <string name="permissions_info">A qué puede acceder el launcher</string>
     <string name="default_home">Aplicación de inicio predeterminada</string>
-    <string name="default_home_info">Haz que Vulcan sea tu pantalla de inicio</string>
-    <string name="default_home_is">Vulcan es tu pantalla de inicio</string>
+    <string name="default_home_info">Haz que Neptune sea tu pantalla de inicio</string>
+    <string name="default_home_is">Neptune es tu pantalla de inicio</string>
     <string name="choose_hidden_apps">Elegir aplicaciones ocultas</string>
     <string name="default_page_one">Añade una página para poder elegirla</string>
     <string name="restart">Reiniciar el launcher</string>
@@ -437,10 +437,10 @@
     <string name="reset">Restablecer</string>
     <string name="import_failed">Error al importar: %1$s</string>
     <string name="import_">Importar</string>
-    <string name="picker_restarted">Vulcan se ha reiniciado mientras el selector estaba abierto. Inténtalo de nuevo</string>
+    <string name="picker_restarted">Neptune se ha reiniciado mientras el selector estaba abierto. Inténtalo de nuevo</string>
     <string name="no_web_search_app">Ninguna aplicación puede hacer búsquedas web</string>
     <string name="cant_open">No se puede abrir %1$s</string>
-    <string name="shortcut_unavailable">El acceso directo no está disponible (configura Vulcan como launcher predeterminado)</string>
+    <string name="shortcut_unavailable">El acceso directo no está disponible (configura Neptune como launcher predeterminado)</string>
     <string name="cant_open_activity">No se puede abrir esta actividad</string>
     <string name="app_not_installed">La aplicación no está instalada</string>
     <string name="move_to_page">Mover a la página</string>
@@ -470,7 +470,7 @@
     <string name="app_shortcut">Acceso directo de aplicación</string>
     <string name="app_shortcut_item">Acceso directo de aplicación…</string>
     <string name="no_app_shortcuts">%1$s no tiene accesos directos</string>
-    <string name="shortcut_requires_home">Configura Vulcan como aplicación de inicio predeterminada para añadir accesos directos de aplicaciones.</string>
+    <string name="shortcut_requires_home">Configura Neptune como aplicación de inicio predeterminada para añadir accesos directos de aplicaciones.</string>
     <string name="activity">Actividad</string>
     <string name="add_to_home">Añadir a la pantalla de inicio</string>
     <string name="work_app">%1$s (trabajo)</string>
@@ -481,12 +481,12 @@
     <string name="lock_needs_9">Para bloquear la pantalla se necesita Android 9</string>
     <string name="no_app_handles">Ninguna aplicación puede hacer esto</string>
     <string name="accessibility_title">Activa el servicio de accesibilidad</string>
-    <string name="accessibility_text">Vulcan usa la API AccessibilityService solo cuando activas un gesto o un acceso directo para bloquear la pantalla o abrir las aplicaciones recientes, las notificaciones, los ajustes rápidos o el menú de encendido.\n\nEl servicio no lee el contenido de la pantalla, no registra tus interacciones y no recopila ni comparte datos personales. Solo realiza la acción que pides. El acceso es opcional; el resto del launcher funciona sin él. Puedes desactivarlo cuando quieras en los ajustes de accesibilidad de Android.\n\nToca Aceptar y abrir ajustes para continuar y, después, activa Acciones de Vulcan.</string>
+    <string name="accessibility_text">Neptune usa la API AccessibilityService solo cuando activas un gesto o un acceso directo para bloquear la pantalla o abrir las aplicaciones recientes, las notificaciones, los ajustes rápidos o el menú de encendido.\n\nEl servicio no lee el contenido de la pantalla, no registra tus interacciones y no recopila ni comparte datos personales. Solo realiza la acción que pides. El acceso es opcional; el resto del launcher funciona sin él. Puedes desactivarlo cuando quieras en los ajustes de accesibilidad de Android.\n\nToca Aceptar y abrir ajustes para continuar y, después, activa Acciones de Neptune.</string>
     <string name="agree_open_settings">Aceptar y abrir ajustes</string>
     <string name="privacy_policy">Política de privacidad</string>
     <string name="backup_saved">Copia de seguridad guardada</string>
     <string name="backup_failed">Error al hacer la copia de seguridad: %1$s</string>
-    <string name="skipped_settings">Se han omitido ajustes con valores que Vulcan no puede usar: %1$s</string>
+    <string name="skipped_settings">Se han omitido ajustes con valores que Neptune no puede usar: %1$s</string>
     <string name="now_media">Multimedia</string>
     <string name="now_notification_access">Activa el acceso a las notificaciones</string>
     <string name="now_playing">Reproduciendo</string>
@@ -575,9 +575,9 @@
     <string name="page_of">Página %1$d de %2$d</string>
     <string name="not_launcher_backup">No es una copia de seguridad de %1$s</string>
     <string name="list_or">%1$s o %2$s</string>
-    <string name="not_vulcan_backup">No es una copia de seguridad de Vulcan</string>
-    <string name="badge_service_label">Insignias de Vulcan</string>
-    <string name="action_service_label">Acciones de Vulcan</string>
+    <string name="not_vulcan_backup">No es una copia de seguridad de Neptune</string>
+    <string name="badge_service_label">Insignias de Neptune</string>
+    <string name="action_service_label">Acciones de Neptune</string>
     <plurals name="filter_icons">
         <item quantity="one">Filtrar %1$d icono</item>
         <item quantity="other">Filtrar %1$d iconos</item>
@@ -640,7 +640,7 @@
     <string name="restore_from_file">Restaurar desde un archivo</string>
     <string name="restore_auto_info">Guardada el %1$s</string>
     <string name="restore_auto_none">Aún no hay copias de seguridad automáticas</string>
-    <string name="restore_auto_none_info">Vulcan guarda una al día en este teléfono y conserva las tres últimas</string>
+    <string name="restore_auto_none_info">Neptune guarda una al día en este teléfono y conserva las tres últimas</string>
     <string name="restore_auto_confirm">¿Sustituir el diseño y los ajustes por la copia de seguridad automática del %1$s?</string>
     <string name="restore">Restaurar</string>
     <string name="share_style_link">Compartir como URL</string>
@@ -662,7 +662,7 @@
         <item quantity="many">¿Aplicar %1$d ajustes de este enlace? Los elementos de tu pantalla de inicio se conservan, aunque los cambios en la cuadrícula pueden moverlos.</item>
     </plurals>
     <string name="import_launcher_backup">Importar desde otro launcher</string>
-    <string name="perm_intro">Vulcan nunca se conecta a internet. Estos permisos le permiten hacer más cosas, y cada uno solo funciona después de que lo concedas en los ajustes de Android.</string>
+    <string name="perm_intro">Neptune nunca se conecta a internet. Estos permisos le permiten hacer más cosas, y cada uno solo funciona después de que lo concedas en los ajustes de Android.</string>
     <string name="perm_count">%1$d de %2$d permitidos</string>
     <string name="perm_notifications">Acceso a las notificaciones</string>
     <string name="perm_notifications_info">Insignias y notificaciones en el menú al mantener pulsado</string>
@@ -688,13 +688,13 @@
     <string name="welcome_tagline">Una pantalla de inicio sin acceso a internet. Nada de lo que hace puede salir de tu teléfono.</string>
     <string name="welcome_begin">Empezar</string>
     <string name="welcome_home_title">Conviértelo en tu inicio</string>
-    <string name="welcome_home_body">Vulcan se abre cuando pulsas Inicio. Puedes volver a cambiarlo cuando quieras en los ajustes de Android.</string>
+    <string name="welcome_home_body">Neptune se abre cuando pulsas Inicio. Puedes volver a cambiarlo cuando quieras en los ajustes de Android.</string>
     <string name="welcome_home_set">Usar como aplicación de inicio</string>
     <string name="welcome_not_now">Ahora no</string>
     <string name="welcome_setup_title">Trae tu pantalla de inicio</string>
     <string name="welcome_setup_body">Elige una copia de seguridad de %1$s y se traerán tus aplicaciones, carpetas, dock, cuadrícula y widgets.</string>
     <string name="welcome_import">Importar desde otro launcher</string>
-    <string name="welcome_restore">Restaurar una copia de seguridad de Vulcan</string>
+    <string name="welcome_restore">Restaurar una copia de seguridad de Neptune</string>
     <string name="welcome_fresh">Empezar de cero</string>
     <string name="widget_slot_add">Toca para añadir</string>
     <string name="widget_slot_missing">Aplicación no instalada</string>
@@ -702,14 +702,14 @@
     <string name="widget_slot_describe">Añadir el widget de %1$s</string>
     <string name="review_title">Tu pantalla de inicio de %1$s</string>
     <string name="review_another">Elegir otro archivo</string>
-    <string name="import_is_vulcan">Es una copia de seguridad de Vulcan: usa «Restaurar desde un archivo».</string>
+    <string name="import_is_vulcan">Es una copia de seguridad de Neptune: usa «Restaurar desde un archivo».</string>
     <string name="import_no_layout">Esta copia de seguridad de %1$s no tiene pantalla de inicio</string>
     <string name="import_nothing">Ninguna aplicación de esta copia está en este teléfono</string>
     <string name="review_grid">%1$d × %2$d</string>
     <string name="review_grid_half">, medias celdas</string>
     <string name="review_grid_start">, empieza en la página %1$d</string>
-    <string name="review_kept">Tu paquete de iconos, tema y demás ajustes de Vulcan se quedan como están.</string>
-    <string name="review_newer">Esta copia de seguridad es de una versión de %1$s más reciente de las que Vulcan conoce. Revisa la vista previa antes de importar.</string>
+    <string name="review_kept">Tu paquete de iconos, tema y demás ajustes de Neptune se quedan como están.</string>
+    <string name="review_newer">Esta copia de seguridad es de una versión de %1$s más reciente de las que Neptune conoce. Revisa la vista previa antes de importar.</string>
     <string name="review_row_renamed">Apps renombradas</string>
     <plurals name="review_tabs"><item quantity="one">%1$d pestaña</item><item quantity="other">%1$d pestañas</item><item quantity="many">%1$d pestañas</item></plurals>
     <plurals name="review_gestures"><item quantity="one">%1$d gesto</item><item quantity="other">%1$d gestos</item><item quantity="many">%1$d gestos</item></plurals>
@@ -732,8 +732,8 @@
     <plurals name="review_folders"><item quantity="one">%1$d carpeta</item><item quantity="other">%1$d carpetas</item><item quantity="many">%1$d carpetas</item></plurals>
     <plurals name="review_pages"><item quantity="one">%1$d página</item><item quantity="other">%1$d páginas</item><item quantity="many">%1$d páginas</item></plurals>
     <plurals name="widgets_title"><item quantity="one">Recupera tu widget</item><item quantity="other">Recupera tus %1$d widgets</item><item quantity="many">Recupera tus %1$d widgets</item></plurals>
-    <string name="widgets_body">Android pregunta una vez antes de que Vulcan pueda mostrar widgets. Marca esta casilla y el resto volverán por sí solos.</string>
-    <string name="widgets_always">Permitir siempre a Vulcan</string>
+    <string name="widgets_body">Android pregunta una vez antes de que Neptune pueda mostrar widgets. Marca esta casilla y el resto volverán por sí solos.</string>
+    <string name="widgets_always">Permitir siempre a Neptune</string>
     <string name="widgets_continue">Continuar</string>
     <string name="widgets_skip">Omitir por ahora</string>
     <!-- App drawer › Tabs and Folders -->
@@ -843,15 +843,15 @@
     <string name="backup_folder_saved">Copias automáticas guardadas en la carpeta</string>
     <string name="backup_folder_failed">No se pudo guardar en esa carpeta</string>
     <string name="backup_save_summary">Guardar en un archivo o enviar a una app</string>
-    <string name="backup_save_stage_title">Configuración actual de Vulcan</string>
+    <string name="backup_save_stage_title">Configuración actual de Neptune</string>
     <string name="backup_save_stage_sub">Copia completa sin conexión (.json) · Diseño, carpetas, widgets y ajustes</string>
     <string name="backup_save_file_card">Guardar en archivo</string>
     <string name="backup_save_file_card_info">Elige una carpeta en este teléfono</string>
     <string name="backup_send_card">Enviar a una app</string>
     <string name="backup_send_card_info">Correo, chat o nube</string>
-    <string name="backup_restore_file_summary">Copia de Vulcan (.json)</string>
-    <string name="restore_file_confirm_named">¿Reemplazar tu diseño y ajustes con %1$s? Vulcan guarda antes una copia automática de tu configuración actual.</string>
-    <string name="restore_file_confirm">¿Reemplazar tu diseño y ajustes con este archivo de copia? Vulcan guarda antes una copia automática de tu configuración actual.</string>
+    <string name="backup_restore_file_summary">Copia de Neptune (.json)</string>
+    <string name="restore_file_confirm_named">¿Reemplazar tu diseño y ajustes con %1$s? Neptune guarda antes una copia automática de tu configuración actual.</string>
+    <string name="restore_file_confirm">¿Reemplazar tu diseño y ajustes con este archivo de copia? Neptune guarda antes una copia automática de tu configuración actual.</string>
     <string name="backup_style_links">Enlaces de estilo</string>
     <string name="backup_style_default_summary">Ajustes predeterminados · Importar una URL</string>
     <string name="backup_style_default_pill">Predeterminado</string>

@@ -662,7 +662,7 @@ val LOOKS =
         ),
         onOff(DRAWER, "showKeyboard", R.string.set_showKeyboard, false),
         onOff(DRAWER, "pullToSearch", R.string.set_pullToSearch, false, R.string.set_pullToSearch_info),
-        // Lounge Chair: what the drawer's search bar opens instead of the built-in search ("none" keeps the built-in).
+        // Neptune: what the drawer's search bar opens instead of the built-in search ("none" keeps the built-in).
         Choice(
             DRAWER,
             "drawerSearchOpens",

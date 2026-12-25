@@ -1,4 +1,4 @@
-# Lounge Chair: builds an installable APK on every push. Download it from the run's page, under Artifacts.
+# Neptune Launcher: builds an installable APK on every push. Download it from the run's page, under Artifacts.
 # With the signing secrets set it builds the signed release; without them, a debug APK for testing only.
 name: Build
 
@@ -34,13 +34,13 @@ jobs:
             printf 'storeFile=%s\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' \
               "$RUNNER_TEMP/release.jks" "$KEYSTORE_PASSWORD" "$KEY_ALIAS" "$KEYSTORE_PASSWORD" > keystore.properties
             ./gradlew --no-daemon assembleRelease
-            cp app/build/outputs/apk/release/app-release.apk dist/lounge-chair.apk
+            cp app/build/outputs/apk/release/app-release.apk dist/neptune-launcher.apk
           else
             ./gradlew --no-daemon assembleDebug
-            cp app/build/outputs/apk/debug/app-debug.apk dist/lounge-chair-debug.apk
+            cp app/build/outputs/apk/debug/app-debug.apk dist/neptune-launcher-debug.apk
           fi
 
       - uses: actions/upload-artifact@v4
         with:
-          name: lounge-chair
+          name: neptune-launcher
           path: dist/*.apk

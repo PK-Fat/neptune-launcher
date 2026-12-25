@@ -1,4 +1,4 @@
-# Bring Vulcan to the front without stopping it: a force-stop drops its accessibility service. On a new install,
+# Bring Neptune to the front without stopping it: a force-stop drops its accessibility service. On a new install,
 # past the welcome screen with a fresh layout, so a flow never depends on one that ran before it.
 appId: dev.vulcanlauncher
 ---

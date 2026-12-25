@@ -1,5 +1,17 @@
 # AGENTS.md
 
+## Neptune Launcher comes first
+
+This is Neptune Launcher (`net.pkfat.neptune`), PK Fat's fork of Vulcan Launcher, a production of The Ministry of Digital Affairs. Everything below this section was written for Vulcan and still explains the code well, but where the two disagree, this section wins:
+
+- **The user decides.** Neptune's goal is that every major part (drawer search, side panel, At a Glance) can be swapped, replaced or turned off.
+- New settings are welcome when they give the user a choice. Raise `SETTINGS_BUDGET` as needed.
+- Libraries are allowed when a feature needs one, such as Smartspacer's launcher kit. Ask PK before adding one.
+- Don't add the `INTERNET` permission without asking PK. Handing off to another app usually does the job.
+- GitHub builds and tests every push to `main` (`.github/workflows/build.yml`).
+- Keep the `dev.vulcanlauncher` package, class names and setting keys, so changes from Vulcan still merge. Run `python3 tools/neptune-clean.py` after each merge.
+- PK is learning git: explain each git step.
+
 An offline-first Android launcher with **no network access**. Read `docs/ARCHITECTURE.md` before changing structure, `PRODUCT.md`, `DESIGN.md`, and `docs/SETTINGS-PATTERNS.md` before UX/UI edits, and `docs/BUILDING.md` for release, F-Droid, or Play builds.
 
 ## Build and test

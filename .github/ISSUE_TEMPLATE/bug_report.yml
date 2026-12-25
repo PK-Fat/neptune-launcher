@@ -1,5 +1,5 @@
 name: Bug report
-description: Report something that isn't working in Vulcan.
+description: Report something that isn't working in Neptune.
 labels: ["bug", "needs triage"]
 body:
   - type: textarea
@@ -12,7 +12,7 @@ body:
 
         **Screenshots:**
 
-        **Vulcan version:**
+        **Neptune version:**
         **Android version and device:**
     validations:
       required: true

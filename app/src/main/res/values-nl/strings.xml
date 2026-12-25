@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="action_service_description">Laat Vulcan het scherm vergrendelen, recente apps, snelinstellingen en het energiemenu openen via gebaren. De scherminhoud wordt nooit uitgelezen.</string>
+    <string name="action_service_description">Laat Neptune het scherm vergrendelen, recente apps, snelinstellingen en het energiemenu openen via gebaren. De scherminhoud wordt nooit uitgelezen.</string>
     <string name="set_cols">Kolommen</string>
     <string name="set_rows">Rijen</string>
     <string name="set_pages">Pagina\'s</string>
@@ -41,7 +41,7 @@
     <string name="set_searchIcons">Iconen zoekbalk</string>
     <string name="search_logo">Logo</string>
     <string name="search_logo_search">Vergrootglas</string>
-    <string name="search_logo_vulcan">Vulcan</string>
+    <string name="search_logo_vulcan">Neptune</string>
     <string name="search_buttons">Knoppen</string>
     <string name="search_buttons_info">Maximaal twee, in de volgorde waarop ze worden aangeklikt</string>
     <string name="searchStyle_rect">Rechthoek</string>
@@ -302,7 +302,7 @@
     <string name="engine_custom">Aangepast…</string>
     <string name="engine_custom_title">Eigen zoekpagina</string>
     <string name="engine_custom_hint" formatted="false">https://example.com/search?q=%s</string>
-    <string name="engine_custom_info" formatted="false">Het adres van een zoekopdracht, met %s voor de zoektermen. Vulcan opent de website altijd in de browser.</string>
+    <string name="engine_custom_info" formatted="false">Het adres van een zoekopdracht, met %s voor de zoektermen. Neptune opent de website altijd in de browser.</string>
     <string name="engine_custom_invalid" formatted="false">Vereist http:// of https:// en %s</string>
     <string name="night_off">Uit</string>
     <string name="night_on">Altijd aan</string>
@@ -454,11 +454,11 @@
     <string name="permissions">Machtigingen</string>
     <string name="permissions_info">Waartoe deze app toegang heeft</string>
     <string name="default_home">Standaard startscherm-app</string>
-    <string name="default_home_info">Maak Vulcan uw startscherm</string>
-    <string name="default_home_is">Vulcan is uw startscherm</string>
+    <string name="default_home_info">Maak Neptune uw startscherm</string>
+    <string name="default_home_is">Neptune is uw startscherm</string>
     <string name="choose_hidden_apps">Kies verborgen apps</string>
     <string name="default_page_one">Voeg een pagina toe om er een te kiezen</string>
-    <string name="restart">Vulcan herstarten</string>
+    <string name="restart">Neptune herstarten</string>
     <string name="about">Over</string>
     <string name="contributors">Bijdragers</string>
     <string name="contrib_info">De mensen die Vulcan hebben gebouwd</string>
@@ -545,10 +545,10 @@
     <string name="reset">Opnieuw instellen</string>
     <string name="import_failed">Importeren mislukt: %1$s</string>
     <string name="import_">Importeren</string>
-    <string name="picker_restarted">Vulcan startte opnieuw terwijl de picker open was. Probeer het opnieuw</string>
+    <string name="picker_restarted">Neptune startte opnieuw terwijl de picker open was. Probeer het opnieuw</string>
     <string name="no_web_search_app">Geen enkele app verwerkt zoeken op internet</string>
     <string name="cant_open">Kan %1$s niet openen</string>
-    <string name="shortcut_unavailable">Snelkoppeling is niet beschikbaar (stel Vulcan in als standaard startscherm-app)</string>
+    <string name="shortcut_unavailable">Snelkoppeling is niet beschikbaar (stel Neptune in als standaard startscherm-app)</string>
     <string name="cant_open_activity">Kan deze activiteit niet openen</string>
     <string name="app_not_installed">App is niet geïnstalleerd</string>
     <string name="app_unavailable">%1$s kan nu niet worden geopend. Mogelijk is deze uitgeschakeld: zie App-info.</string>
@@ -583,7 +583,7 @@
     <string name="app_shortcut">App-snelkoppeling</string>
     <string name="app_shortcut_item">App-snelkoppeling…</string>
     <string name="no_app_shortcuts">%1$s heeft geen snelkoppelingen</string>
-    <string name="shortcut_requires_home">Stel Vulcan in als uw standaard startscherm-app om app-snelkoppelingen toe te voegen.</string>
+    <string name="shortcut_requires_home">Stel Neptune in als uw standaard startscherm-app om app-snelkoppelingen toe te voegen.</string>
     <string name="activity">Activiteit</string>
     <string name="add_to_home">Toevoegen aan startscherm</string>
     <string name="add_apps">Apps</string>
@@ -613,12 +613,12 @@
     <string name="no_app_handles">Geen enkele app regelt dit</string>
     <string name="no_voice_app">Geen spraakapp geïnstalleerd. Installeer een spraak-naar-tekst-app om met uw stem te zoeken.</string>
     <string name="accessibility_title">Schakel de toegankelijkheidsservice in</string>
-    <string name="accessibility_text">Vulcan gebruikt de AccessibilityService API alleen wanneer u een gebaar of snelkoppeling activeert om het scherm te vergrendelen, recente apps, meldingen, snelle instellingen of het aan/uit-menu te openen.\n\nDe service leest geen scherminhoud, neemt uw interacties niet op en verzamelt of deelt geen persoonlijke gegevens. Het voert alleen de actie uit waar u om vraagt. Toegang is optioneel; de rest van de launcher werkt zonder. U kunt dit op elk gewenst moment uitschakelen in de Android-toegankelijkheidsinstellingen.\n\nTik op Akkoord en open de instellingen om door te gaan. Schakel vervolgens Vulcan-acties in.</string>
+    <string name="accessibility_text">Neptune gebruikt de AccessibilityService API alleen wanneer u een gebaar of snelkoppeling activeert om het scherm te vergrendelen, recente apps, meldingen, snelle instellingen of het aan/uit-menu te openen.\n\nDe service leest geen scherminhoud, neemt uw interacties niet op en verzamelt of deelt geen persoonlijke gegevens. Het voert alleen de actie uit waar u om vraagt. Toegang is optioneel; de rest van de launcher werkt zonder. U kunt dit op elk gewenst moment uitschakelen in de Android-toegankelijkheidsinstellingen.\n\nTik op Akkoord en open de instellingen om door te gaan. Schakel vervolgens Neptune-acties in.</string>
     <string name="agree_open_settings">Akkoord en instellingen openen</string>
     <string name="privacy_policy">Privacybeleid</string>
     <string name="backup_saved">Back-up opgeslagen</string>
     <string name="backup_failed">Back-up mislukt: %1$s</string>
-    <string name="skipped_settings">Overgeslagen instellingen met waarden die Vulcan niet kan gebruiken: %1$s</string>
+    <string name="skipped_settings">Overgeslagen instellingen met waarden die Neptune niet kan gebruiken: %1$s</string>
     <string name="now_media">Media</string>
     <string name="now_notification_access">Schakel toegang tot meldingen in</string>
     <string name="now_playing">Spelen</string>
@@ -731,16 +731,16 @@
     <string name="not_launcher_backup">Geen back-up van %1$s</string>
     <!-- The last two of a list: "Lawnchair or Octopi". -->
     <string name="list_or">%1$s van %2$s</string>
-    <string name="not_vulcan_backup">Geen Vulcan-back-up</string>
+    <string name="not_vulcan_backup">Geen Neptune-back-up</string>
     <string name="backup_empty">Het bestand is leeg. Het is mogelijk dat de back-up nog niet is opgeslagen.</string>
     <string name="backup_other_launcher">Een back-up van een andere launcher: gebruik Importeren hieronder.</string>
-    <string name="backup_newer">Gemaakt door een nieuwere versie van Vulcan. Update Vulcan om deze back-up te herstellen.</string>
+    <string name="backup_newer">Gemaakt door een nieuwere versie van Neptune. Update Neptune om deze back-up te herstellen.</string>
     <string name="backup_too_large">Het bestand is te groot om als back-up te dienen</string>
     <string name="import_damaged">Het bestand is beschadigd of onvolledig. Kopieer het opnieuw.</string>
     <string name="auto_backup_not_saved">De automatische back-up kan niet worden opgeslagen</string>
     <string name="restore_not_saved">De herstelde configuratie kan niet worden opgeslagen</string>
-    <string name="badge_service_label">Vulcan-badges</string>
-    <string name="action_service_label">Vulcan-acties</string>
+    <string name="badge_service_label">Neptune-badges</string>
+    <string name="action_service_label">Neptune-acties</string>
     <plurals name="filter_icons">
         <item quantity="one">Filter %1$d icoon</item>
         <item quantity="other">Filter %1$d iconen</item>
@@ -787,8 +787,8 @@
     <string name="low_contrast_info">Met deze kleur zou sommige tekst een contrast van %1$s:1 hebben, onder de %2$s:1 moet deze gemakkelijk leesbaar zijn.</string>
     <string name="save_anyway">Toch sparen</string>
     <string name="theme_system">Systeemkleuren</string>
-    <string name="colors_day_info">Dagkleuren worden gebruikt als Vulcan in de lichte modus staat. Stelt u een kleur niet zelf in, dan wordt die door het thema bepaald.</string>
-    <string name="colors_night_info">Nachtkleuren worden gebruikt als Vulcan in de donkere modus staat: ’s nachts, of wanneer het donkere paneelthema is ingesteld.</string>
+    <string name="colors_day_info">Dagkleuren worden gebruikt als Neptune in de lichte modus staat. Stelt u een kleur niet zelf in, dan wordt die door het thema bepaald.</string>
+    <string name="colors_night_info">Nachtkleuren worden gebruikt als Neptune in de donkere modus staat: ’s nachts, of wanneer het donkere paneelthema is ingesteld.</string>
     <string name="colors_everywhere">Overal</string>
     <string name="colors_surfaces">Oppervlakken</string>
     <string name="colors_parts">Delen · gelijk voor dag en nacht</string>
@@ -824,19 +824,19 @@
     <string name="no_work_profile">Geen werkprofiel</string>
     <string name="work_paused">Werkprofiel onderbroken</string>
     <string name="work_resumed">Werkprofiel aan</string>
-    <string name="work_needs_home">Maak van Vulcan uw startscherm-app om werk-apps te pauzeren</string>
+    <string name="work_needs_home">Maak van Neptune uw startscherm-app om werk-apps te pauzeren</string>
     <string name="work_refused">Android heeft het werkprofiel niet gewijzigd</string>
     <string name="no_flashlight">Er is momenteel geen zaklamp beschikbaar</string>
     <string name="name">Naam</string>
     <string name="backup_panel_reset">Begin opnieuw</string>
     <string name="backup_to_file">Bewaar een back-up</string>
-    <!-- The name under Vulcan's icon in Android's "Open with" list and share sheet, for a backup file. -->
-    <string name="open_backup_label">Herstellen in Vulcan</string>
+    <!-- The name under Neptune's icon in Android's "Open with" list and share sheet, for a backup file. -->
+    <string name="open_backup_label">Herstellen in Neptune</string>
     <string name="backup_send">Back-up verzenden</string>
     <string name="restore_from_file">Herstellen vanuit een bestand</string>
     <string name="restore_auto_info">%1$s opgeslagen</string>
     <string name="restore_auto_none">Er zijn nog geen automatische back-ups</string>
-    <string name="restore_auto_none_info">Vulcan bewaart er één per dag op deze telefoon en bewaart de laatste drie</string>
+    <string name="restore_auto_none_info">Neptune bewaart er één per dag op deze telefoon en bewaart de laatste drie</string>
     <string name="restore_auto_confirm">De lay-out en instellingen vervangen door de automatische back-up van %1$s?</string>
     <string name="restore">Herstellen</string>
     <string name="share_style_link">Deel als URL</string>
@@ -857,7 +857,7 @@
         <item quantity="other">%1$d-instellingen toepassen via deze link? Uw startschermitems blijven opgeslagen, hoewel rasterwijzigingen deze kunnen verplaatsen.</item>
     </plurals>
     <string name="import_launcher_backup">Importeren vanuit een andere launcher</string>
-    <string name="perm_intro">Vulcan gaat nooit online. Deze laten het meer doen, en ze werken allemaal alleen nadat u dit hebt toegestaan ​​in de Android-instellingen.</string>
+    <string name="perm_intro">Neptune gaat nooit online. Deze laten het meer doen, en ze werken allemaal alleen nadat u dit hebt toegestaan ​​in de Android-instellingen.</string>
     <string name="perm_count">%1$d of %2$d toegestaan</string>
     <string name="perm_notifications">Meldingen</string>
     <string name="perm_notifications_info">Badges en meldingen in het lang ingedrukt houden-menu</string>
@@ -885,7 +885,7 @@
     <string name="welcome_tagline">Een startscherm zonder internettoegang. Niets wat erop gebeurt kan de telefoon verlaten...</string>
     <string name="welcome_begin">Aan de slag</string>
     <string name="welcome_home_title">Maak er uw thuis van</string>
-    <string name="welcome_home_body">Vulcan wordt geopend als u op Home drukt. U kunt op elk gewenst moment terugschakelen via de Android-instellingen.</string>
+    <string name="welcome_home_body">Neptune wordt geopend als u op Home drukt. U kunt op elk gewenst moment terugschakelen via de Android-instellingen.</string>
     <string name="welcome_home_set">Instellen als startscherm-app</string>
     <string name="welcome_not_now">Niet nu</string>
     <string name="welcome_setup_title">Neem uw startscherm mee</string>
@@ -898,7 +898,7 @@
     <string name="quick_start_title">Maak het eigen</string>
     <string name="quick_start_body">Dit is later aan te passen in de instellingen</string>
     <string name="quick_colors">Kleuren</string>
-    <string name="quick_vulcan">Vulcan</string>
+    <string name="quick_vulcan">Neptune</string>
     <string name="quick_wallpaper">Achtergrond</string>
     <string name="quick_black">Zwart</string>
     <string name="quick_mode">Licht of donker</string>
@@ -913,16 +913,16 @@
     <string name="widget_slot_describe">Voeg de widget %1$s toe</string>
     <string name="review_title">Uw %1$s startscherm</string>
     <string name="review_another">Kies een ander bestand</string>
-    <string name="import_is_vulcan">Dat is een Vulcan-back-up: gebruik Herstellen vanuit een bestand.</string>
+    <string name="import_is_vulcan">Dat is een Neptune-back-up: gebruik Herstellen vanuit een bestand.</string>
     <string name="import_unreadable">Kan deze back-up %1$s niet lezen</string>
     <string name="import_no_layout">Deze %1$s-back-up heeft geen startscherm</string>
     <string name="import_nothing">Geen van de apps van deze back-up staat op deze telefoon</string>
     <string name="review_grid">%1$d × %2$d</string>
     <string name="review_grid_half">, halve cellen</string>
     <string name="review_grid_start">, begint op pagina %1$d</string>
-    <string name="review_kept">Uw icon pack, thema en andere Vulcan-instellingen blijven zoals ze zijn.</string>
-    <string name="review_kept_rest">De andere Vulcan-instellingen blijven gelijk.</string>
-    <string name="review_newer">Deze back-up is van een nieuwere %1$s dan Vulcan weet. Controleer het voorbeeld voordat u importeert.</string>
+    <string name="review_kept">Uw icon pack, thema en andere Neptune-instellingen blijven zoals ze zijn.</string>
+    <string name="review_kept_rest">De andere Neptune-instellingen blijven gelijk.</string>
+    <string name="review_newer">Deze back-up is van een nieuwere %1$s dan Neptune weet. Controleer het voorbeeld voordat u importeert.</string>
     <string name="review_row_renamed">Hernoemde apps</string>
     <string name="review_row_icons">Aangepaste iconen</string>
     <string name="review_row_settings">Aangepaste instellingen</string>
@@ -930,7 +930,7 @@
     <string name="review_labels_home">Startscherm: %1$s</string>
     <string name="review_labels_dock">Dock: %1$s</string>
     <string name="review_no_room">Er is geen ruimte op het startscherm</string>
-    <string name="review_wallpaper">Vulcan behoudt de systeemachtergrond</string>
+    <string name="review_wallpaper">Neptune behoudt de systeemachtergrond</string>
     <string name="review_damaged">Part of this backup is damaged, so some of it stays behind. Check the preview before you import.</string>
     <plurals name="review_tabs"><item quantity="one">Tabblad %1$d</item><item quantity="other">%1$d tabbladen</item></plurals>
     <plurals name="review_gestures"><item quantity="one">%1$d gebaar</item><item quantity="other">%1$d gebaren</item></plurals>
@@ -947,7 +947,7 @@
     <string name="review_widget_unavailable">Niet beschikbaar op dit apparaat</string>
     <plurals name="review_widgets"><item quantity="one">%1$d widget</item><item quantity="other">%1$d widgets</item></plurals>
     <plurals name="review_shortcuts"><item quantity="one">%1$d koppeling</item><item quantity="other">%1$d koppelingen</item></plurals>
-    <string name="review_shortcut_kind">Vulcan kan dit soort koppeling niet openen</string>
+    <string name="review_shortcut_kind">Neptune kan dit soort koppeling niet openen</string>
     <plurals name="review_icons"><item quantity="one">%1$d icoon</item><item quantity="other">%1$d iconen</item></plurals>
     <plurals name="review_icons_pages"><item quantity="one">%1$d icoon op dockpagina\'s %2$d</item><item quantity="other">%1$d iconen op %2$d dock-pagina\'s</item></plurals>
     <string name="review_row_widgets">Widgets</string>
@@ -957,7 +957,7 @@
     <plurals name="review_folders"><item quantity="one">%1$d map</item><item quantity="other">%1$d mappen</item></plurals>
     <plurals name="review_pages"><item quantity="one">%1$d pagina</item><item quantity="other">%1$d pagina\'s</item></plurals>
     <plurals name="widgets_title"><item quantity="one">Breng uw widget terug</item><item quantity="other">Breng uw %1$d widgets terug</item></plurals>
-    <string name="widgets_body">Android vraagt eenmalig of Vulcan widgets mag tonen. Vink dit vakje aan en de rest komt vanzelf terug.</string>
+    <string name="widgets_body">Android vraagt eenmalig of Neptune widgets mag tonen. Vink dit vakje aan en de rest komt vanzelf terug.</string>
     <string name="widgets_always">Altijd toestaan</string>
     <string name="widgets_continue">Doorgaan</string>
     <string name="widgets_skip">Overslaan voor nu</string>
@@ -1148,7 +1148,7 @@
     <string name="badges_preview_off">Badges zijn uitgeschakeld – iconen blijven schoon</string>
     <string name="badges_preview_dynamic">Toont meldingsafbeelding indien beschikbaar; valt terug op kleur</string>
     <string name="badges_perm_title">Toegang tot meldingen vereist</string>
-    <string name="badges_perm_info">Laat Vulcan het aantal ongelezen badges lezen</string>
+    <string name="badges_perm_info">Laat Neptune het aantal ongelezen badges lezen</string>
 
     <!-- Look & feel consolidated sheets -->
     <string name="sec_colors_night">Kleuren en nachtmodus</string>
@@ -1249,7 +1249,7 @@
 
     <!-- Pluggable search bar widget (#185) -->
     <string name="search_bar_replace">Vervangen door widget</string>
-    <string name="search_bar_restore">Zoeken van Vulcan herstellen</string>
+    <string name="search_bar_restore">Zoeken van Neptune herstellen</string>
     <string name="search_bar_home_menu">Startscherm-menu</string>
 
     <!-- ColorEditor alpha slider (#168) -->
@@ -1349,15 +1349,15 @@
     <string name="backup_folder_saved">Automatische back-ups opgeslagen in de map</string>
     <string name="backup_folder_failed">Kon niet opslaan in die map</string>
     <string name="backup_save_summary">Opslaan als bestand of verzenden naar een app</string>
-    <string name="backup_save_stage_title">Huidige Vulcan-instelling</string>
+    <string name="backup_save_stage_title">Huidige Neptune-instelling</string>
     <string name="backup_save_stage_sub">Volledige offline back-up (.json) · Indeling, mappen, widgets &amp; instellingen</string>
     <string name="backup_save_file_card">Opslaan als bestand</string>
     <string name="backup_save_file_card_info">Kies een map op deze telefoon</string>
     <string name="backup_send_card">Verzenden naar een app</string>
     <string name="backup_send_card_info">Mail, chat of cloudopslag</string>
-    <string name="backup_restore_file_summary">Vulcan-back-up (.json)</string>
-    <string name="restore_file_confirm_named">Je indeling en instellingen vervangen door %1$s? Vulcan bewaart eerst een automatische kopie van je huidige instelling.</string>
-    <string name="restore_file_confirm">Je indeling en instellingen vervangen door dit back-upbestand? Vulcan bewaart eerst een automatische kopie van je huidige instelling.</string>
+    <string name="backup_restore_file_summary">Neptune-back-up (.json)</string>
+    <string name="restore_file_confirm_named">Je indeling en instellingen vervangen door %1$s? Neptune bewaart eerst een automatische kopie van je huidige instelling.</string>
+    <string name="restore_file_confirm">Je indeling en instellingen vervangen door dit back-upbestand? Neptune bewaart eerst een automatische kopie van je huidige instelling.</string>
     <string name="backup_style_links">Stijllinks</string>
     <string name="backup_style_default_summary">Standaardinstellingen · Importeer een URL</string>
     <string name="backup_style_default_pill">Standaard</string>

@@ -617,7 +617,7 @@ class Drawer(private val a: MainActivity) {
             )
         else null
     /**
-     * Lounge Chair: the action the search bar runs instead of searching here, or null for the built-in search. The two
+     * Neptune: the action the search bar runs instead of searching here, or null for the built-in search. The two
      * actions that lead back to this bar would loop, so they count as built-in.
      */
     private val searchOpens =

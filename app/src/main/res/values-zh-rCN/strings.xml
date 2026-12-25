@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="action_service_description">允许 Vulcan 通过手势锁定屏幕、打开最近任务、快捷设置和电源菜单。不会读取屏幕内容。</string>
+    <string name="action_service_description">允许 Neptune 通过手势锁定屏幕、打开最近任务、快捷设置和电源菜单。不会读取屏幕内容。</string>
     <string name="set_cols">列数</string>
     <string name="set_rows">行数</string>
     <string name="set_pages">页数</string>
@@ -378,8 +378,8 @@
     <string name="permissions">权限</string>
     <string name="permissions_info">启动器可以访问的内容</string>
     <string name="default_home">默认主屏幕应用</string>
-    <string name="default_home_info">将 Vulcan 设为主屏幕</string>
-    <string name="default_home_is">Vulcan 已设为主屏幕</string>
+    <string name="default_home_info">将 Neptune 设为主屏幕</string>
+    <string name="default_home_is">Neptune 已设为主屏幕</string>
     <string name="choose_hidden_apps">选择要隐藏的应用</string>
     <string name="default_page_one">再添加一个页面即可选择默认页面</string>
     <string name="restart">重启启动器</string>
@@ -461,10 +461,10 @@
     <string name="reset">重置</string>
     <string name="import_failed">导入失败：%1$s</string>
     <string name="import_">导入</string>
-    <string name="picker_restarted">选择过程中 Vulcan 已重启，请重试</string>
+    <string name="picker_restarted">选择过程中 Neptune 已重启，请重试</string>
     <string name="no_web_search_app">没有可处理网页搜索的应用</string>
     <string name="cant_open">无法打开 %1$s</string>
-    <string name="shortcut_unavailable">快捷方式不可用（请将 Vulcan 设为默认启动器）</string>
+    <string name="shortcut_unavailable">快捷方式不可用（请将 Neptune 设为默认启动器）</string>
     <string name="cant_open_activity">无法打开此应用界面</string>
     <string name="app_not_installed">应用未安装</string>
     <string name="app_unavailable">暂时无法打开 %1$s。应用可能已停用，请查看“应用信息”。</string>
@@ -496,7 +496,7 @@
     <string name="app_shortcut">应用快捷方式</string>
     <string name="app_shortcut_item">应用快捷方式…</string>
     <string name="no_app_shortcuts">%1$s 没有快捷方式</string>
-    <string name="shortcut_requires_home">请将 Vulcan 设为默认主屏幕应用，以添加应用快捷方式。</string>
+    <string name="shortcut_requires_home">请将 Neptune 设为默认主屏幕应用，以添加应用快捷方式。</string>
     <string name="activity">应用界面（Activity）</string>
     <string name="add_to_home">添加到主屏幕</string>
     <string name="work_app">%1$s（工作）</string>
@@ -508,12 +508,12 @@
     <string name="no_app_handles">没有支持此操作的应用</string>
     <string name="no_voice_app">未安装语音识别应用。请安装语音转文字应用以使用语音搜索。</string>
     <string name="accessibility_title">开启无障碍服务</string>
-    <string name="accessibility_text">Vulcan 仅在你通过手势或快捷方式锁屏、打开最近任务、通知栏、快捷设置或电源菜单时使用 AccessibilityService API。\n\n此服务不会读取屏幕内容、记录你的操作，也不会收集或分享个人数据，只会执行你请求的操作。此权限为可选项，不授予也不影响启动器的其他功能。你可以随时在 Android 的无障碍设置中将其关闭。\n\n点按“同意并打开设置”以继续，然后启用“Vulcan 操作”。</string>
+    <string name="accessibility_text">Neptune 仅在你通过手势或快捷方式锁屏、打开最近任务、通知栏、快捷设置或电源菜单时使用 AccessibilityService API。\n\n此服务不会读取屏幕内容、记录你的操作，也不会收集或分享个人数据，只会执行你请求的操作。此权限为可选项，不授予也不影响启动器的其他功能。你可以随时在 Android 的无障碍设置中将其关闭。\n\n点按“同意并打开设置”以继续，然后启用“Neptune 操作”。</string>
     <string name="agree_open_settings">同意并打开设置</string>
     <string name="privacy_policy">隐私政策</string>
     <string name="backup_saved">备份已保存</string>
     <string name="backup_failed">备份失败：%1$s</string>
-    <string name="skipped_settings">已跳过设置值不受 Vulcan 支持的选项：%1$s</string>
+    <string name="skipped_settings">已跳过设置值不受 Neptune 支持的选项：%1$s</string>
     <string name="now_media">媒体</string>
     <string name="now_notification_access">开启通知使用权</string>
     <string name="now_playing">正在播放</string>
@@ -614,15 +614,15 @@
     <string name="not_launcher_backup">这不是 %1$s 的备份</string>
     <!-- The last two of a list: "Lawnchair or Octopi". -->
     <string name="list_or">%1$s 或 %2$s</string>
-    <string name="not_vulcan_backup">这不是 Vulcan 备份</string>
+    <string name="not_vulcan_backup">这不是 Neptune 备份</string>
     <string name="backup_empty">文件为空，备份可能尚未保存完成。</string>
     <string name="backup_other_launcher">这是其他启动器的备份，请使用下方的“导入”。</string>
-    <string name="backup_newer">此备份由较新版本的 Vulcan 创建，请更新 Vulcan 后恢复。</string>
+    <string name="backup_newer">此备份由较新版本的 Neptune 创建，请更新 Neptune 后恢复。</string>
     <string name="backup_too_large">文件过大，不是有效的备份文件</string>
     <string name="auto_backup_not_saved">无法保存自动备份</string>
     <string name="restore_not_saved">无法保存恢复后的配置</string>
-    <string name="badge_service_label">Vulcan 角标</string>
-    <string name="action_service_label">Vulcan 操作</string>
+    <string name="badge_service_label">Neptune 角标</string>
+    <string name="action_service_label">Neptune 操作</string>
     <plurals name="filter_icons">
         <item quantity="other">筛选 %1$d 个图标</item>
     </plurals>
@@ -673,7 +673,7 @@
     <string name="no_work_profile">没有工作资料</string>
     <string name="work_paused">工作资料已暂停</string>
     <string name="work_resumed">工作资料已开启</string>
-    <string name="work_needs_home">请将 Vulcan 设为主屏幕应用，以暂停工作应用</string>
+    <string name="work_needs_home">请将 Neptune 设为主屏幕应用，以暂停工作应用</string>
     <string name="work_refused">Android 未更改工作资料状态</string>
     <string name="no_flashlight">手电筒暂不可用</string>
     <string name="name">名称</string>
@@ -682,7 +682,7 @@
     <string name="restore_from_file">从文件恢复</string>
     <string name="restore_auto_info">保存于 %1$s</string>
     <string name="restore_auto_none">暂无自动备份</string>
-    <string name="restore_auto_none_info">Vulcan 每天在此手机上保存一份备份，并保留最近三份。</string>
+    <string name="restore_auto_none_info">Neptune 每天在此手机上保存一份备份，并保留最近三份。</string>
     <string name="restore_auto_confirm">要用 %1$s 的自动备份替换当前布局和设置吗？</string>
     <string name="restore">恢复</string>
     <string name="share_style_link">以链接形式分享</string>
@@ -702,7 +702,7 @@
         <item quantity="other">要应用此链接中的 %1$d 项设置吗？主屏幕项目会保留，但网格变更可能会移动它们的位置。</item>
     </plurals>
     <string name="import_launcher_backup">从其他启动器导入</string>
-    <string name="perm_intro">Vulcan 从不联网。以下权限可提供更多功能，且都需要你在 Android 设置中允许后才会生效。</string>
+    <string name="perm_intro">Neptune 从不联网。以下权限可提供更多功能，且都需要你在 Android 设置中允许后才会生效。</string>
     <string name="perm_count">已允许 %1$d 项，共 %2$d 项</string>
     <string name="perm_notifications">通知使用权</string>
     <string name="perm_notifications_info">用于角标和长按菜单中的通知</string>
@@ -724,13 +724,13 @@
     <string name="welcome_tagline">一个没有网络访问权限的主屏幕。所有操作均在手机上完成，数据也不会离开手机。</string>
     <string name="welcome_begin">开始使用</string>
     <string name="welcome_home_title">设为你的主屏幕</string>
-    <string name="welcome_home_body">按下主屏幕按钮即可打开 Vulcan。你可以随时在 Android 设置中切换回原来的主屏幕。</string>
+    <string name="welcome_home_body">按下主屏幕按钮即可打开 Neptune。你可以随时在 Android 设置中切换回原来的主屏幕。</string>
     <string name="welcome_home_set">设为主屏幕应用</string>
     <string name="welcome_not_now">暂不</string>
     <string name="welcome_setup_title">迁移你的主屏幕</string>
     <string name="welcome_setup_body">选择一份 %1$s 备份，即可迁移应用、文件夹、底栏、网格和小组件。</string>
     <string name="welcome_import">从其他启动器导入</string>
-    <string name="welcome_restore">恢复 Vulcan 备份</string>
+    <string name="welcome_restore">恢复 Neptune 备份</string>
     <string name="welcome_fresh">从头开始</string>
     <string name="widget_slot_add">点按添加</string>
     <string name="widget_slot_missing">应用未安装</string>
@@ -738,14 +738,14 @@
     <string name="widget_slot_describe">添加 %1$s 小组件</string>
     <string name="review_title">你的 %1$s 主屏幕</string>
     <string name="review_another">选择其他文件</string>
-    <string name="import_is_vulcan">这是 Vulcan 备份，请使用“从文件恢复”。</string>
+    <string name="import_is_vulcan">这是 Neptune 备份，请使用“从文件恢复”。</string>
     <string name="import_no_layout">这份 %1$s 备份中没有主屏幕布局</string>
     <string name="import_nothing">此手机未安装备份中的任何应用</string>
     <string name="review_grid">%1$d × %2$d</string>
     <string name="review_grid_half">，半格定位</string>
     <string name="review_grid_start">，从第 %1$d 页开始</string>
-    <string name="review_kept">你的图标包、主题和其他 Vulcan 设置将保持不变。</string>
-    <string name="review_newer">此备份来自较新版本的 %1$s，Vulcan 尚未适配。请在导入前检查预览。</string>
+    <string name="review_kept">你的图标包、主题和其他 Neptune 设置将保持不变。</string>
+    <string name="review_newer">此备份来自较新版本的 %1$s，Neptune 尚未适配。请在导入前检查预览。</string>
     <string name="review_row_renamed">已重命名的应用</string>
     <plurals name="review_tabs"><item quantity="other">%1$d 个标签页</item></plurals>
     <plurals name="review_gestures"><item quantity="other">%1$d 个手势</item></plurals>
@@ -768,8 +768,8 @@
     <plurals name="review_folders"><item quantity="other">%1$d 个文件夹</item></plurals>
     <plurals name="review_pages"><item quantity="other">%1$d 页</item></plurals>
     <plurals name="widgets_title"><item quantity="other">恢复你的 %1$d 个小组件</item></plurals>
-    <string name="widgets_body">Android 会在 Vulcan 显示小组件前请求一次授权。勾选此选项后，其余小组件将自动恢复。</string>
-    <string name="widgets_always">始终允许 Vulcan</string>
+    <string name="widgets_body">Android 会在 Neptune 显示小组件前请求一次授权。勾选此选项后，其余小组件将自动恢复。</string>
+    <string name="widgets_always">始终允许 Neptune</string>
     <string name="widgets_continue">继续</string>
     <string name="widgets_skip">暂时跳过</string>
     <!-- App drawer › Tabs and Folders -->
@@ -927,7 +927,7 @@
     <string name="badges_preview_off">角标已关闭，图标保持简洁</string>
     <string name="badges_preview_dynamic">有通知图片时显示图片，否则显示纯色角标</string>
     <string name="badges_perm_title">需要通知使用权</string>
-    <string name="badges_perm_info">允许 Vulcan 读取未读通知数，以显示角标</string>
+    <string name="badges_perm_info">允许 Neptune 读取未读通知数，以显示角标</string>
 
     <!-- Look & feel consolidated sheets -->
     <string name="sec_colors_night">颜色与夜间模式</string>
@@ -1049,15 +1049,15 @@
     <string name="backup_folder_saved">自动备份已保存到文件夹</string>
     <string name="backup_folder_failed">无法保存到该文件夹</string>
     <string name="backup_save_summary">保存到文件或发送到其他应用</string>
-    <string name="backup_save_stage_title">当前 Vulcan 配置</string>
+    <string name="backup_save_stage_title">当前 Neptune 配置</string>
     <string name="backup_save_stage_sub">完整离线备份 (.json) · 布局、文件夹、小组件和设置</string>
     <string name="backup_save_file_card">保存到文件</string>
     <string name="backup_save_file_card_info">选择此手机上的文件夹</string>
     <string name="backup_send_card">发送到应用</string>
     <string name="backup_send_card_info">邮件、聊天或网盘</string>
-    <string name="backup_restore_file_summary">Vulcan 备份 (.json)</string>
-    <string name="restore_file_confirm_named">要使用 %1$s 替换您的布局和设置吗？Vulcan 会先自动保存一份当前配置的副本。</string>
-    <string name="restore_file_confirm">要使用此备份文件替换您的布局和设置吗？Vulcan 会先自动保存一份当前配置的副本。</string>
+    <string name="backup_restore_file_summary">Neptune 备份 (.json)</string>
+    <string name="restore_file_confirm_named">要使用 %1$s 替换您的布局和设置吗？Neptune 会先自动保存一份当前配置的副本。</string>
+    <string name="restore_file_confirm">要使用此备份文件替换您的布局和设置吗？Neptune 会先自动保存一份当前配置的副本。</string>
     <string name="backup_style_links">样式链接</string>
     <string name="backup_style_default_summary">默认设置 · 导入链接</string>
     <string name="backup_style_default_pill">默认</string>
